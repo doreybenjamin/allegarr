@@ -125,7 +125,14 @@ export const FileIcon = icon(<path d="M14 3H7a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h10a
 
 export const CheckIcon = icon(<path d="m5 12 5 5L20 7" />);
 
-export const CleanupIcon = icon(<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v6M14 11v6" />);
+// A broom: the page sweeps finished torrents, it is not a bin of files.
+export const CleanupIcon = icon(
+  <>
+    <path d="m16 22-1-4M8 22l1-4" />
+    <path d="M19 14a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2h-3a1 1 0 0 1-1-1V4a2 2 0 0 0-4 0v5a1 1 0 0 1-1 1H6a2 2 0 0 0-2 2v1a1 1 0 0 0 1 1" />
+    <path d="M19 14H5l-1.97 6.77A1 1 0 0 0 4 22h16a1 1 0 0 0 .97-1.23z" />
+  </>,
+);
 
 export const LibraryIcon = icon(
   <>
