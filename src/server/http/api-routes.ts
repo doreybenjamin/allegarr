@@ -5,7 +5,6 @@ import { audit } from '../auth/audit.js';
 import { listInstances, testInstance, upsertInstance } from '../arr/instances.js';
 import type { Service } from '../arr/types.js';
 import { dropExcludedIndexers, dropExcludedTerms } from '../library/store-candidates.js';
-import { readRegistryToken, registryStatus, writeRegistryToken } from '../secrets/registry.js';
 import { getSettings, updateSettings } from '../settings.js';
 import type { AuditResponse, ConnectionTestResponse, ConnectionView, SettingsView } from '../../shared/types.js';
 import { HttpError, parseWith, readJson } from './errors.js';
@@ -66,57 +65,6 @@ const serviceOf = (raw: string): Service => {
 export function registerApiRoutes(app: Hono<AppEnv>, ctx: HttpContext): void {
   const { db, key } = ctx;
   const instanceOptions = () => ({ now: ctx.now(), isReplacementRunning: ctx.isReplacementRunning, fetchImpl: ctx.fetchImpl });
-
-  const registryBody = z.object({ token: z.string().max(512) }).strict();
-
-  app.get('/api/registry', (c) => c.json(registryStatus(db, ctx.registryToken)));
-
-  app.put('/api/registry', async (c) => {
-    const { token } = await readJson(c, registryBody);
-    try {
-      const status = writeRegistryToken(db, key, ctx.registryToken, token, ctx.now());
-      audit(db, 'settings_updated', { fields: 'registryToken' }, ctx.now());
-      return c.json(status);
-    } catch (e) {
-      if (e instanceof Error && e.message === 'DEFINED_BY_ENV') {
-        throw new HttpError(409, 'ENV_DEFINED', 'This value is defined by the environment and cannot be changed here.');
-      }
-      if (e instanceof Error && e.message === 'INVALID_TOKEN') throw new HttpError(400, 'VALIDATION', 'The token contains invalid characters.', { field: 'token' });
-      throw e;
-    }
-  });
-
-  app.post('/api/registry/test', async (c) => {
-    const body = await readJson(c, registryBody.partial());
-    const typed = body.token?.trim();
-    let token = typed || null;
-    if (!token) {
-      try {
-        token = readRegistryToken(db, key, ctx.registryToken);
-      } catch {
-        throw new HttpError(500, 'DECRYPT_FAILED', 'The encryption key changed: enter the registry token again.');
-      }
-    }
-    if (!token) throw new HttpError(400, 'VALIDATION', 'The token is required.', { field: 'token' });
-    const fetchImpl = ctx.fetchImpl ?? fetch;
-    let response: Response;
-    try {
-      const basic = `Basic ${Buffer.from(`allegarr:${token}`).toString('base64')}`;
-      response = await fetchImpl('https://ghcr.io/token?service=ghcr.io&scope=repository:doreybenjamin/allegarr:pull', {
-        headers: { Accept: 'application/json', Authorization: basic },
-        redirect: 'manual',
-        signal: AbortSignal.timeout(30_000),
-      });
-    } catch {
-      return c.json({ ok: false, error: 'Could not reach the registry.' });
-    }
-    if (!response.ok) {
-      await response.body?.cancel().catch(() => undefined);
-      return c.json({ ok: false, error: 'The registry refused the token.' });
-    }
-    await response.body?.cancel().catch(() => undefined);
-    return c.json({ ok: true, error: null });
-  });
 
   app.get('/api/settings', (c) => c.json(getSettings(db) satisfies SettingsView));
 

@@ -125,6 +125,16 @@ describe('migrate', () => {
   });
 });
 
+describe('migration 30: the registry token', () => {
+  it('erases the saved token, which the public image no longer needs', () => {
+    const db = new Database(':memory:');
+    migrate(db, MIGRATIONS.filter((m) => m.version <= 29));
+    db.prepare("INSERT INTO app_secrets (name, encrypted_value, updated_at) VALUES ('registry_token', 'encrypted', 'x')").run();
+    migrate(db);
+    expect(db.prepare('SELECT name FROM app_secrets').all()).toEqual([]);
+  });
+});
+
 describe('migration 26: titles hidden by mistake', () => {
   it('brings back every hidden title the user never asked to hide', () => {
     const db = new Database(':memory:');

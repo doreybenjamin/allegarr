@@ -22,6 +22,8 @@ vi.mock('@hono/node-server', async (orig) => {
 });
 
 const KEY = Buffer.alloc(32, 7).toString('base64');
+/** The image registry, so that no test asks the real one. */
+const registry: typeof fetch = async (input) => Response.json(String(input).includes('/token') ? { token: 'bearer-example' } : { tags: [] });
 const dirs: string[] = [];
 const closers: Array<() => Promise<void>> = [];
 
@@ -45,7 +47,7 @@ const envFor = (dataDir: string) => ({
 
 async function start(dataDir = tempDir(), opts: Partial<NonNullable<Parameters<typeof startServer>[1]>> = {}) {
   const logs: string[] = [];
-  const server = await startServer(envFor(dataDir), { hostname: '127.0.0.1', port: 0, webRoot: join(dataDir, 'no-web'), log: (l) => logs.push(l), ...opts });
+  const server = await startServer(envFor(dataDir), { hostname: '127.0.0.1', port: 0, webRoot: join(dataDir, 'no-web'), log: (l) => logs.push(l), updateFetch: registry, ...opts });
   closers.push(() => server.close());
   return { server, logs, url: `http://127.0.0.1:${server.port}` };
 }
@@ -54,11 +56,11 @@ describe('startServer', () => {
   it('listens on HOST when no hostname option is given, and on 0.0.0.0 otherwise', async () => {
     served.hostnames.length = 0;
     const dir = tempDir();
-    const a = await startServer({ ...envFor(dir), HOST: '127.0.0.1' }, { port: 0, webRoot: join(dir, 'no-web'), log: () => undefined });
+    const a = await startServer({ ...envFor(dir), HOST: '127.0.0.1' }, { port: 0, webRoot: join(dir, 'no-web'), log: () => undefined, updateFetch: registry });
     closers.push(() => a.close());
     await a.close();
     const dir2 = tempDir();
-    const b = await startServer({ ...envFor(dir2), HOST: '' }, { port: 0, webRoot: join(dir2, 'no-web'), log: () => undefined });
+    const b = await startServer({ ...envFor(dir2), HOST: '' }, { port: 0, webRoot: join(dir2, 'no-web'), log: () => undefined, updateFetch: registry });
     closers.push(() => b.close());
     await b.close();
     expect(served.hostnames).toEqual(['127.0.0.1', '0.0.0.0']);
@@ -85,6 +87,13 @@ describe('startServer', () => {
     const res = await fetch(`${url}/health`);
     expect(res.status).toBe(200);
     for (const [input] of spy.mock.calls) expect(String(input).startsWith('http://127.0.0.1:')).toBe(true);
+  });
+
+  it('looks for a newer image at startup, without any credential', async () => {
+    const updateFetch = vi.fn(registry);
+    await start(tempDir(), { updateFetch });
+    await vi.waitFor(() => expect(updateFetch).toHaveBeenCalledTimes(2));
+    expect(new Headers(updateFetch.mock.calls[0]![1]?.headers).has('Authorization')).toBe(false);
   });
 
   describe('background wiring', () => {

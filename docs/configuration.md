@@ -8,7 +8,6 @@ Every variable is optional. Empty strings for `DATA_DIR`, `PORT`, `HOST`, and `T
 | `ALLEGARR_ENCRYPTION_KEY_FILE` | no | none (the data directory is used) | Path of the key file, for example on a second volume. Created on first start (mode `0600`) when missing. Ignored when `ALLEGARR_ENCRYPTION_KEY` is set. |
 | `ALLEGARR_PUBLIC_ORIGIN` | no | `http://localhost:8080` | `http` or `https` URL. The origin (scheme, host, port) must be the one the browser uses. State-changing requests must send that exact `Origin`. |
 | `ALLEGARR_TRUSTED_PROXIES` | no | empty | Comma-separated IPs or CIDR ranges. `X-Forwarded-For` is read only when the socket peer is in this list. Leave empty when nothing proxies the app. |
-| `ALLEGARR_REGISTRY_TOKEN` | no | token saved in Settings | Optional GitHub token (`read:packages`) for the newer-image check. When set, it overrides the token saved in the app and the field is read-only. |
 | `DATA_DIR` | no | `/config` | SQLite directory. Use `./data` for a local run (`data/` is gitignored). |
 | `HOST` | no | `0.0.0.0` | Listen address. Use `127.0.0.1` on a machine that should not accept LAN connections. |
 | `PORT` | no | `8080` | Listen port (1–65535). |

@@ -38,8 +38,6 @@ class RegistryRefusal extends Error {
 }
 
 interface Options {
-  /** A GitHub token allowed to read packages, or a reader called on each check. Without one, nothing is asked. */
-  token: string | null | (() => string | null);
   currentVersion: string;
   now: () => Date;
   fetchImpl?: typeof fetch;
@@ -48,7 +46,7 @@ interface Options {
 
 /**
  * Says whether a newer image of Allegarr is published. Reads the registry only: it pulls nothing and updates nothing.
- * The token is sent to the sign-in of the registry and nowhere else, and never reaches the log.
+ * The image is public: no credential is sent.
  */
 export class ImageUpdateCheck {
   private found: string | null = null;
@@ -62,23 +60,21 @@ export class ImageUpdateCheck {
 
   /** At most one question every six hours. A failure keeps the last answer. */
   async tick(): Promise<void> {
-    const token = typeof this.options.token === 'function' ? this.options.token() : this.options.token;
     const { currentVersion, now, log } = this.options;
-    if (!token) return;
     const at = now().getTime();
     if (this.askedAt !== null && at - this.askedAt < CHECK_INTERVAL_MS) return;
     this.askedAt = at;
     try {
-      this.found = newerRelease(currentVersion, await this.tags(token));
+      this.found = newerRelease(currentVersion, await this.tags());
     } catch (e) {
-      // Nothing of the error itself: its message could quote the token.
+      // Nothing of the error itself: only the HTTP code is worth keeping.
       log(`Update check failed${e instanceof RegistryRefusal ? ` (HTTP ${e.status})` : ''}.`);
     }
   }
 
-  private async get(url: string, authorization: string): Promise<{ body: Record<string, unknown>; link: string | null }> {
+  private async get(url: string, authorization?: string): Promise<{ body: Record<string, unknown>; link: string | null }> {
     const response = await (this.options.fetchImpl ?? fetch)(url, {
-      headers: { Accept: 'application/json', Authorization: authorization },
+      headers: { Accept: 'application/json', ...(authorization && { Authorization: authorization }) },
       redirect: 'manual',
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
@@ -87,9 +83,8 @@ export class ImageUpdateCheck {
     return { body: body ?? {}, link: response.headers.get('Link') };
   }
 
-  private async tags(token: string): Promise<string[]> {
-    const basic = `Basic ${Buffer.from(`allegarr:${token}`).toString('base64')}`;
-    const signIn = await this.get(`${REGISTRY}/token?service=ghcr.io&scope=repository:${REPOSITORY}:pull`, basic);
+  private async tags(): Promise<string[]> {
+    const signIn = await this.get(`${REGISTRY}/token?service=ghcr.io&scope=repository:${REPOSITORY}:pull`);
     if (typeof signIn.body.token !== 'string') throw new Error('No token');
     const bearer = `Bearer ${signIn.body.token}`;
 

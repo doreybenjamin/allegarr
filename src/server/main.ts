@@ -10,7 +10,6 @@ import { loadConfig } from './config.js';
 import { assertWritableDir } from './data-dir.js';
 import { bindEnvCredentials } from './env-credentials.js';
 import { ensureEncryptionKey } from './encryption-key.js';
-import { readRegistryToken } from './secrets/registry.js';
 import { DB_FILENAME, openDb } from './db/index.js';
 import { activeConnectors } from './arr/instances.js';
 import { qbitClientOf } from './integrations/qbit.js';
@@ -40,6 +39,8 @@ export interface StartOptions {
   /** Longest wait for a running job when closing. Defaults to 10 seconds. */
   stopTimeoutMs?: number;
   log?: (line: string) => void;
+  /** How the image registry is asked; tests pass a fake one. */
+  updateFetch?: typeof fetch;
 }
 
 export interface RunningServer {
@@ -89,9 +90,9 @@ export async function startServer(env: NodeJS.ProcessEnv, opts: StartOptions = {
     // Off until the user switches it on on the Cleanup page.
     const cleaner = new AutoCleaner({ db, qbit, now: () => new Date(), log });
 
-    // Looks for a newer image only when a registry token is given.
+    // Looks for a newer image in the public registry.
     const updates = new ImageUpdateCheck({
-      token: () => readRegistryToken(db, encryptionKey, config.registryToken),
+      fetchImpl: opts.updateFetch,
       currentVersion: appVersion(),
       now: () => new Date(),
       log,
@@ -115,7 +116,6 @@ export async function startServer(env: NodeJS.ProcessEnv, opts: StartOptions = {
       timeZone: config.timeZone,
       onConnectionSaved: () => runNow(syncLibrary),
       newerVersion: () => updates.newer(),
-      registryToken: config.registryToken,
     });
 
     const server = await new Promise<Server>((resolve, reject) => {

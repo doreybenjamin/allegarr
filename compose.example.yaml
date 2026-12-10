@@ -17,8 +17,6 @@ services:
       # ALLEGARR_ENCRYPTION_KEY_FILE: "/keys/allegarr.key"
       ALLEGARR_PUBLIC_ORIGIN: "${ALLEGARR_PUBLIC_ORIGIN:-http://localhost:8080}"
       ALLEGARR_TRUSTED_PROXIES: "${ALLEGARR_TRUSTED_PROXIES:-}"
-      # Optional. A token saved in Settings is used when this is empty. When set, the form is read-only.
-      # ALLEGARR_REGISTRY_TOKEN: "${ALLEGARR_REGISTRY_TOKEN:-}"
     volumes:
       - config:/config
       # - keys:/keys

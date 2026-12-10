@@ -7,8 +7,7 @@ export type Handler = Reply | ((init: RequestInit | undefined) => Reply);
 export function mockFetch(routes: Record<string, Handler>) {
   const fn = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
     const key = `${init?.method ?? 'GET'} ${String(input)}`;
-    // Settings always reads whether an update token is saved. Tests override this by naming the route.
-    const handler = routes[key] ?? (key === 'GET /api/registry' ? { body: { configured: false, source: 'none' } } : undefined);
+    const handler = routes[key];
     if (!handler) throw new Error(`Unexpected request: ${key}`);
     const reply = typeof handler === 'function' ? handler(init) : handler;
     return new Response(JSON.stringify(reply.body ?? {}), { status: reply.status ?? 200, headers: { 'Content-Type': 'application/json' } });

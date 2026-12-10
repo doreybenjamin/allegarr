@@ -27,8 +27,6 @@ export interface AppDeps {
   onConnectionSaved?: () => void;
   /** The newer published version of the image, when the check found one. */
   newerVersion?: () => string | null;
-  /** Registry token from the environment, when set. It overrides the database. */
-  registryToken?: string | null;
   /** Socket peer address. Defaults to the Node server's connection info; tests inject their own. */
   getRemoteAddress?: (c: Context) => string | undefined;
 }
@@ -50,5 +48,4 @@ export interface HttpContext {
   timeZone: string;
   onConnectionSaved: () => void;
   newerVersion: () => string | null;
-  registryToken: string | null;
 }

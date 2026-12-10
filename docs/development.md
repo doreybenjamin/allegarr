@@ -47,7 +47,7 @@ The image is published to `ghcr.io/doreybenjamin/allegarr` on every `v*` tag by 
 
 To publish a version: bump `version` in `package.json` (commit `chore(release): X.Y.Z`), then push the tag `vX.Y.Z`. The publish workflow writes that tag into `package.json` before the image build, so the number shown in the app matches the tag.
 
-A “!” next to the version means a newer stable image tag was seen on GHCR. That check runs only if `ALLEGARR_REGISTRY_TOKEN` is set (a classic GitHub token with `read:packages` only). The check lists tags; it does not pull or upgrade. With no token, nothing is queried. The image has to be readable with that token.
+A “!” next to the version means a newer stable image tag was seen on GHCR. The image is public, so the check needs no token. It lists tags at startup then every 6 hours; it does not pull or upgrade.
 
 ## Contributing
 

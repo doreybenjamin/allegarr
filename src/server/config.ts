@@ -14,8 +14,6 @@ export interface Config {
   host: string;
   /** IANA zone of the scan window. */
   timeZone: string;
-  /** GitHub token (read:packages) used to look for a newer image; null: look in the database, or do not check. */
-  registryToken: string | null;
   /** Service addresses and keys set in the environment. They override the database. */
   envCredentials: EnvCredentials;
 }
@@ -25,7 +23,6 @@ const schema = z.object({
   ALLEGARR_ENCRYPTION_KEY_FILE: z.string().optional(),
   ALLEGARR_PUBLIC_ORIGIN: z.string().optional(),
   ALLEGARR_TRUSTED_PROXIES: z.string().optional(),
-  ALLEGARR_REGISTRY_TOKEN: z.string().optional(),
   DATA_DIR: z.string().min(1, 'DATA_DIR must not be empty').default('/config'),
   HOST: z.string().optional(),
   TZ: z
@@ -50,7 +47,7 @@ const schema = z.object({
 export function loadConfig(env: NodeJS.ProcessEnv): Config {
   // Docker and .env files pass empty strings for unset variables.
   const cleaned = { ...env };
-  for (const name of ['DATA_DIR', 'PORT', 'HOST', 'TZ', 'ALLEGARR_ENCRYPTION_KEY', 'ALLEGARR_ENCRYPTION_KEY_FILE', 'ALLEGARR_PUBLIC_ORIGIN', 'ALLEGARR_REGISTRY_TOKEN']) {
+  for (const name of ['DATA_DIR', 'PORT', 'HOST', 'TZ', 'ALLEGARR_ENCRYPTION_KEY', 'ALLEGARR_ENCRYPTION_KEY_FILE', 'ALLEGARR_PUBLIC_ORIGIN']) {
     if (cleaned[name] === '') delete cleaned[name];
   }
   const result = schema.safeParse(cleaned);
@@ -90,7 +87,6 @@ export function loadConfig(env: NodeJS.ProcessEnv): Config {
     port: e.PORT,
     host: e.HOST ?? '0.0.0.0',
     timeZone: e.TZ ?? Intl.DateTimeFormat().resolvedOptions().timeZone,
-    registryToken: e.ALLEGARR_REGISTRY_TOKEN?.trim() || null,
     envCredentials,
   };
 }

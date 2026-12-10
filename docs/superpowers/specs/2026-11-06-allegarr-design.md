@@ -283,7 +283,7 @@ A single Docker container, on the same network as Radarr and Sonarr.
 
 - **Language and tools**: TypeScript, Node 22, Hono server, React interface, SQLite database, Vitest tests.
 - **Access**: `allegarr.example.com` behind a reverse proxy (Traefik, for example), which provides HTTPS. Authentication is built into the application (see “Security”).
-- **Secrets**: API keys, the qBittorrent password and the registry token are encrypted in the database (AES-256-GCM). The encryption key comes from `ALLEGARR_ENCRYPTION_KEY` if it is defined, otherwise from the file at `ALLEGARR_ENCRYPTION_KEY_FILE` if it is set, otherwise from a file created at first start in the data volume. The registry token can also come from `ALLEGARR_REGISTRY_TOKEN`, which then takes precedence over the database. None of these secrets is sent to the browser or committed.
+- **Secrets**: API keys and the qBittorrent password are encrypted in the database (AES-256-GCM). The encryption key comes from `ALLEGARR_ENCRYPTION_KEY` if it is defined, otherwise from the file at `ALLEGARR_ENCRYPTION_KEY_FILE` if it is set, otherwise from a file created at first start in the data volume. None of these secrets is sent to the browser or committed.
 - **Files**: no media volume. Allegarr acts only through the Radarr and Sonarr APIs, reads those of qBittorrent and Prowlarr, and its only persistent data is the SQLite database. The free space comes from qBittorrent, not from a mounted disk.
 
 ### Modules
@@ -357,7 +357,7 @@ It keeps every action of the user and every decision of the scan: successful and
 
 The version of the application is displayed in the top bar; it comes from `package.json` at build time.
 
-**Update available**: if `ALLEGARR_REGISTRY_TOKEN` (GitHub token, `read:packages` right only, since the image may be private) is provided, the server reads the list of tags of `ghcr.io/doreybenjamin/allegarr` at startup then every 6 hours. When a stable `vX.Y.Z` tag exceeds the running version, a “!” is displayed beside the version number, with the available version on hover, on focus and for screen readers. The check only reads: nothing is downloaded or updated. A failure keeps the last response and writes in the process log only one sentence and the HTTP code. Without a token, no request is sent. The token is sent only to the registry connection, never to the browser or into the logs.
+**Update available**: the server reads the list of tags of `ghcr.io/doreybenjamin/allegarr` at startup then every 6 hours. The image is public: the registry is asked for an anonymous pass, and no credential or data about the library is sent. When a stable `vX.Y.Z` tag exceeds the running version, a “!” is displayed beside the version number, with the available version on hover, on focus and for screen readers. The check only reads: nothing is downloaded or updated. A failure keeps the last response and writes in the process log only one sentence and the HTTP code.
 
 ### Container and dependencies
 
@@ -397,7 +397,7 @@ Allegarr is distributed as a Docker image.
 - **Image**: `ghcr.io/doreybenjamin/allegarr`, built in several stages to keep only what is needed to run.
 - **Publication**: GitHub Actions builds and publishes the image at every `v*` tag, after the tests and the dependency audit. It receives the version tag and `latest`.
 - **Compose**: `compose.example.yaml` is the starting point, and `scripts/docker-setup.sh` writes a `compose.yaml` from a few questions. Pin the image by tag or by digest (`@sha256:…`) in real use. A reverse proxy in front provides HTTPS; Allegarr's own authentication replaces any proxy-level authentication.
-- **Environment**: `TZ`, which also serves for the scan window, plus the public origin, the trusted proxies and, if wanted, the encryption key (variable or key file) and the registry token. Radarr and Sonarr are configured in the interface.
+- **Environment**: `TZ`, which also serves for the scan window, plus the public origin, the trusted proxies and, if wanted, the encryption key (variable or key file). Radarr and Sonarr are configured in the interface.
 - **User**: `user: "1000:1000"`. The image never needs to start as root.
 - **Data**: a `config:/config` volume holds the SQLite database. An optional second volume (`/keys`) can hold the encryption key file. No media volume is mounted.
 - **Health**: a `HEALTHCHECK` queries a `/health` route, which returns only the state of the service and therefore requires no session. It is a declared exception to the authentication rule.

@@ -144,7 +144,7 @@ Then open the address you chose and **create the account straight away**: until 
 
 ## Security in short
 
-One administrator account (Argon2id, optional TOTP). There is no option that turns authentication off. Every route needs a session except sign-in, first setup and `GET /health`. State-changing requests must carry the expected `Origin`. Secrets are encrypted at rest and never returned by the API or written to logs. Allegarr sends no telemetry: it only talks to the services you configure, and to TMDB and Trakt if you connect them.
+One administrator account (Argon2id, optional TOTP). There is no option that turns authentication off. Every route needs a session except sign-in, first setup and `GET /health`. State-changing requests must carry the expected `Origin`. Secrets are encrypted at rest and never returned by the API or written to logs. Allegarr sends no telemetry: it only talks to the services you configure, to TMDB and Trakt if you connect them, and to GitHub’s public image registry (`ghcr.io`) to tell you when a newer version is published. That check sends no credential and no data about your library.
 
 ## More
 

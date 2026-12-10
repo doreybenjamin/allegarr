@@ -50,7 +50,6 @@ export function createApp(deps: AppDeps): App {
     timeZone: deps.timeZone,
     onConnectionSaved: deps.onConnectionSaved ?? (() => undefined),
     newerVersion: deps.newerVersion ?? (() => null),
-    registryToken: deps.registryToken ?? null,
   };
 
   const app = new Hono<AppEnv>();

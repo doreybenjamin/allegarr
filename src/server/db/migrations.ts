@@ -515,6 +515,11 @@ UPDATE sonder_units SET status = 'pending', size_bytes = NULL WHERE status = 'no
   updated_at TEXT NOT NULL
 );`,
   },
+  {
+    version: 30,
+    // The image is public: the registry token is no longer used, so it is not kept. The table stays for a rollback.
+    sql: "DELETE FROM app_secrets WHERE name = 'registry_token';",
+  },
 ];
 
 export function migrate(db: Db, migrations: Migration[] = MIGRATIONS): void {

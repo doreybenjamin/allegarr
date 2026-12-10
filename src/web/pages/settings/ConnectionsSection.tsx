@@ -6,7 +6,6 @@ import { ConnectionForm } from './ConnectionForm.js';
 import { HealthStrip } from './HealthStrip.js';
 import { IntegrationForm } from './IntegrationForm.js';
 import { ProwlarrIndexers } from './ProwlarrIndexers.js';
-import { RegistryTokenForm } from './RegistryTokenForm.js';
 import { TraktDevice } from './TraktDevice.js';
 import { Alert } from '@/components/ui/alert.js';
 
@@ -55,7 +54,6 @@ export function ConnectionsSection() {
       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,28rem),1fr))] items-start gap-6 [&>:not([data-slot=card])]:col-span-full [&>[data-slot=card]]:max-w-none">
         {live ? <ConnectionList load={live.connections} onChanged={live.connections.refresh} /> : <OwnConnections />}
         <IntegrationsSection load={integrations} />
-        <RegistryTokenForm />
       </div>
     </>
   );

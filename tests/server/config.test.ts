@@ -58,12 +58,6 @@ describe('loadConfig', () => {
     expect(loadConfig({ ...validEnv, HOST: '' }).host).toBe('0.0.0.0');
   });
 
-  it('reads the optional registry token, and treats empty as unset', () => {
-    expect(loadConfig(validEnv).registryToken).toBeNull();
-    expect(loadConfig({ ...validEnv, ALLEGARR_REGISTRY_TOKEN: '' }).registryToken).toBeNull();
-    expect(loadConfig({ ...validEnv, ALLEGARR_REGISTRY_TOKEN: ' ghp_example ' }).registryToken).toBe('ghp_example');
-  });
-
   it('does not require Radarr or Sonarr variables', () => {
     expect(() => loadConfig(validEnv)).not.toThrow();
   });
@@ -89,7 +83,6 @@ describe('loadConfig', () => {
     const c = loadConfig({});
     expect(c.encryptionKey).toBeNull();
     expect(c.publicOrigin).toBe('http://localhost:8080');
-    expect(c.registryToken).toBeNull();
   });
 
   it('rejects an encryption key that is not 32 bytes', () => {
