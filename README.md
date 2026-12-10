@@ -126,7 +126,11 @@ What to change:
 - **`TZ`**: your own zone, such as `America/New_York` or `UTC`.
 - **Encryption key**: nothing to set. The first start writes `encryption.key` in the `config` volume. To keep it off the database volume, add a `keys` volume mounted on `/keys` and set `ALLEGARR_ENCRYPTION_KEY_FILE: "/keys/allegarr.key"`.
 
-The container runs as user `1000:1000`. If you replace the `config` volume with a folder, give it to that user first (`sudo chown 1000:1000 ./config`), or the start stops on `EACCES`.
+The container runs as user `1000:1000` and never as root, so it cannot change the owner of a mounted folder. The `config` volume above needs nothing. If you use a folder of your own instead (`./config:/config`, or a volume bound to a folder with `driver_opts`), create it for that user **before** the first start, or the start stops with "cannot write":
+
+```bash
+mkdir -p config && sudo chown -R 1000:1000 config
+```
 
 [`compose.example.yaml`](compose.example.yaml) is the same file with every option commented, and [Configuration](docs/configuration.md) lists all the variables.
 

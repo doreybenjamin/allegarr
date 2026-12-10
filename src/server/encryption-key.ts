@@ -1,6 +1,7 @@
 import { randomBytes } from 'node:crypto';
-import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { chmodSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { basename, dirname, join } from 'node:path';
+import { assertWritableDir } from './data-dir.js';
 
 /** File in the data directory. Mode 0600: the process user can read it, and nobody else. */
 export const ENCRYPTION_KEY_FILE = 'encryption.key';
@@ -26,7 +27,6 @@ export function ensureEncryptionKey(dataDir: string, fromEnv: Buffer | null, key
   const path = keyFile ?? legacy;
   const name = keyFile ? basename(keyFile) : ENCRYPTION_KEY_FILE;
   const where = keyFile ? 'the key file' : 'the data directory';
-  mkdirSync(dirname(path), { recursive: true });
   if (existsSync(path)) {
     let text = '';
     try {
@@ -44,6 +44,7 @@ export function ensureEncryptionKey(dataDir: string, fromEnv: Buffer | null, key
   if (path !== legacy && existsSync(legacy)) {
     throw new Error(`${ENCRYPTION_KEY_FILE} still exists in the data directory: move it to ${name} instead of starting a new key.`);
   }
+  assertWritableDir(dirname(path));
   const key = randomBytes(32);
   writeFileSync(path, key.toString('base64') + '\n', { mode: 0o600 });
   chmodSync(path, 0o600);

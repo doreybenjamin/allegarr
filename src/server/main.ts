@@ -1,4 +1,4 @@
-import { mkdirSync, readFileSync } from 'node:fs';
+import { readFileSync } from 'node:fs';
 import type { Server } from 'node:http';
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -7,6 +7,7 @@ import { getAccount } from './auth/setup.js';
 import { verifyDummy } from './auth/password.js';
 import { bindLegacySecrets } from './auth/secret-upgrade.js';
 import { loadConfig } from './config.js';
+import { assertWritableDir } from './data-dir.js';
 import { bindEnvCredentials } from './env-credentials.js';
 import { ensureEncryptionKey } from './encryption-key.js';
 import { readRegistryToken } from './secrets/registry.js';
@@ -54,11 +55,11 @@ const appVersion = () => (JSON.parse(readFileSync(new URL('../../package.json', 
 export async function startServer(env: NodeJS.ProcessEnv, opts: StartOptions = {}): Promise<RunningServer> {
   const log = opts.log ?? ((line: string) => console.log(line));
   const config = loadConfig(env);
+  assertWritableDir(config.dataDir);
   const createdKey = config.encryptionKey === null;
   const encryptionKey = ensureEncryptionKey(config.dataDir, config.encryptionKey, config.encryptionKeyFile);
   if (createdKey) log(`Encryption key stored in ${config.encryptionKeyFile ? 'the key file' : 'the data directory'}. Keep that file: without it, saved secrets cannot be read.`);
 
-  mkdirSync(config.dataDir, { recursive: true });
   const db = openDb(join(config.dataDir, DB_FILENAME));
   bindEnvCredentials(db, config.envCredentials);
 
