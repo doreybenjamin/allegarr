@@ -4,30 +4,88 @@ Allegarr finds lighter releases of the movies and series already in Radarr and S
 
 It is a self-hosted web app: one admin account, SQLite, one Docker image. Behaviour is specified in [the design document](docs/superpowers/specs/2026-11-06-allegarr-design.md).
 
+## Why not just search in Radarr?
+
+Radarr and Sonarr are built to upgrade a library, not to slim it down: nothing tells you which titles could weigh less. Doing it by hand means doing this for one title after another:
+
+| By hand, in Radarr or Sonarr | With Allegarr |
+|---|---|
+| Guess which titles are worth a look | The whole library is listed by space to gain, biggest first |
+| Open a title, click the search icon, wait for the indexers | The searches ran during the night: the results are already there |
+| Compare size, score, quality, language and seeders by eye, and skip rejected releases | Up to three releases per title, already filtered by your quality profiles and ranked |
+| Check what the download costs on your tracker ratio | Freeleech and the effect on your ratio are written on the choice |
+| Grab, then force the import when the lighter file is "not an upgrade" | One click: Allegarr checks the release again, follows the download, checks the received file and imports it, or asks you when something does not match |
+
 ## What it does
 
-- **Scans your library at night**, in slices, and looks for lighter releases. The scan only searches: it never downloads or deletes anything.
-- **Offers up to three choices per title** (space saved, indexer, score, quality, language, seeders), applying the rules already defined in Radarr and Sonarr.
+- **Finds the lighter releases for you.** The library is scanned at night, in slices. The scan only searches: it never downloads or deletes anything.
+- **Offers the best choices of each title** (space saved, indexer, score, quality, language, seeders), applying the rules already defined in Radarr and Sonarr.
 - **Replaces one title per click.** The release is checked again just before the download, and the old file is not touched before the download has finished. If a forced import then fails, the old file may already be gone: Allegarr says so, and the downloaded file stays in the download client.
-- **Cleans up qBittorrent seeds, manages tracker ratio and freeleech, and completes catalogues** on request. Every removal takes one title (or one torrent) at a time and is logged. The download of a replacement in progress is never removed.
+- **Cleans the library** of what almost everyone watched (Tautulli) or what you rated poorly (Plex, Trakt).
+- **Completes the catalogue of a streaming network** (TMDB): what you have, what is missing, what it would weigh, and the lightest releases for it.
+- **Cleans up qBittorrent seeds** and manages tracker ratio and freeleech. Every removal takes one title (or one torrent) at a time and is logged. The download of a replacement in progress is never removed.
 
 Nothing starts without a click, except the scan's searches and the automatic qBittorrent cleanup when you turn it on (off by default).
 
 ## Screenshots
 
-The real interface, running on the built-in demo: invented titles, and simulated Radarr, Sonarr, qBittorrent, Prowlarr and Tautulli (their versions end in `-demo`). Run it yourself with `pnpm demo`, then sign in with the account written to `.demo/login.txt`.
+The real interface, running on the built-in demo: invented titles and covers, and simulated Radarr, Sonarr, qBittorrent, Prowlarr, Tautulli, Plex and TMDB. Run it yourself with `pnpm demo`, then sign in with the account written to `.demo/login.txt`.
 
 ![Overview: space to save, space already saved, library map and replacements in progress](docs/screenshots/dashboard.png)
 
-**Compare the releases.** Each title lists the lighter versions found, with the space saved, score, indexer and seeders.
+### The best releases, already found
 
-![Replacements: two lighter releases for a movie, then a series season](docs/screenshots/scan-results.png)
+Titles sorted by space to gain. Each one lists up to three releases, with the space saved, score, seeders, freeleech and the effect on your ratio.
 
-**Replace one title.** *Replace…* opens a summary; nothing starts until you confirm.
+![Replacements: three ranked releases for a movie, then a series season](docs/screenshots/scan-results.png)
+
+*Replace…* opens a summary; nothing starts until you confirm.
 
 ![Confirmation shown before a replacement starts](docs/screenshots/replacement-details.png)
 
-More screens: [a replacement waiting for your decision](docs/screenshots/in-progress.png), [finished replacements](docs/screenshots/history.png), [library cleanup](docs/screenshots/library.png), [connections](docs/screenshots/settings.png), [qBittorrent and Prowlarr settings](docs/screenshots/settings-qbittorrent.png).
+## Know what you can let go
+
+Allegarr reads what your household watched and what you rated, then lists the titles already in Radarr and Sonarr that are only taking up space, heaviest first.
+
+- **Watched by several people (Tautulli).** Each title shows who watched it. The list proposes by default what all your accounts but one have watched; you choose which accounts count, and how many of them must have seen a title. A view counts from 85 % (adjustable) or when marked watched. A series is proposed as a whole.
+- **Rated poorly (Plex, Trakt).** What you rated 4 out of 10 or less (adjustable). Only your own ratings count, never the public score.
+
+Removing is one title per click, after a confirmation. The files are deleted only if you tick the box, and another box stops lists from bringing the title back.
+
+![Library: titles watched by almost every account, with who watched them and their weight](docs/screenshots/library.png)
+
+![Library: poorly rated titles, with their Plex rating and weight](docs/screenshots/library-rated.png)
+
+## See what you could add, before downloading
+
+Completion compares your library with the catalogue of the streaming networks you follow (Apple TV+, Disney+, HBO Max, Netflix, Paramount+, Prime Video), using TMDB.
+
+1. **Where you stand:** the share of each network you already have, and the space it takes.
+2. **What it would cost:** pick the missing titles and their quality profile. Allegarr adds them to Radarr or Sonarr without monitoring or searching there, then looks for their lightest releases itself and totals the weight.
+3. **What would be left:** the free space on your download disk afterwards, while the copy seeds and once it is gone.
+4. **Download when you decide:** one release, one click.
+
+Movies are listed from each network's catalogue in France; series are not tied to a country.
+
+![Completion: three followed networks with their completion and the space still needed](docs/screenshots/completion.png)
+
+![Completion: three releases for a missing movie, with size, quality, seeders and ratio](docs/screenshots/completion-releases.png)
+
+## Connections
+
+Everything is set up under *Settings → Connections*. Only Radarr or Sonarr is required; each other service unlocks one thing.
+
+| Service | What Allegarr uses it for | What you enter |
+|---|---|---|
+| Radarr, Sonarr | The library, the quality rules, the downloads | Address and API key |
+| qBittorrent | Free disk space, finished torrents to clean up | Address, username, password |
+| Prowlarr | The list of your indexers | Address and API key |
+| Tautulli | Who watched what | Address and API key |
+| Plex | Your ratings | Address and token |
+| Trakt | Your ratings | Client ID and secret of your API app, then a code to link the account |
+| TMDB | Network catalogues for Completion | API key |
+
+More screens: [a replacement waiting for your decision](docs/screenshots/in-progress.png), [finished replacements](docs/screenshots/history.png), [connections](docs/screenshots/settings.png), [qBittorrent and Prowlarr settings](docs/screenshots/settings-qbittorrent.png).
 
 ## Quick start with Docker
 
