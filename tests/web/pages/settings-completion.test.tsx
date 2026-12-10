@@ -38,7 +38,7 @@ describe('Settings Completion', () => {
     await userEvent.click(save);
     await waitFor(() => expect(fn.mock.calls.some((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')).toBe(true));
     const patch = fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')!;
-    expect(JSON.parse(String((patch[1] as RequestInit).body))).toEqual({ completionNetworks: ['apple-tv', 'netflix'], completionSeedCopy: true, tmdbLanguage: 'en-US' });
+    expect(JSON.parse(String((patch[1] as RequestInit).body))).toEqual({ completionNetworks: ['apple-tv', 'netflix'], completionSeedCopy: true, tmdbLanguage: 'en-US', completionRegion: 'FR' });
     expect(await screen.findByText('Saved.')).toBeTruthy();
   });
 
@@ -52,6 +52,18 @@ describe('Settings Completion', () => {
     await waitFor(() => expect(fn.mock.calls.some((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')).toBe(true));
     const patch = fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')!;
     expect(JSON.parse(String((patch[1] as RequestInit).body)).tmdbLanguage).toBe('fr-FR');
+    expect(await screen.findByText('Saved.')).toBeTruthy();
+  });
+
+  it('saves the country of the movie catalogues', async () => {
+    const fn = await openCompletion({ 'PATCH /api/settings': { body: { ...settings, completionRegion: 'US' } } });
+    const save = (await screen.findByRole('button', { name: 'Save' })) as HTMLButtonElement;
+    await userEvent.selectOptions(screen.getByLabelText('Country for movie catalogues'), 'US');
+    expect(save.disabled).toBe(false);
+    await userEvent.click(save);
+    await waitFor(() => expect(fn.mock.calls.some((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')).toBe(true));
+    const patch = fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'PATCH')!;
+    expect(JSON.parse(String((patch[1] as RequestInit).body)).completionRegion).toBe('US');
     expect(await screen.findByText('Saved.')).toBeTruthy();
   });
 

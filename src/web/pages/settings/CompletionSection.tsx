@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import type { SettingsView, SonderState } from '../../../shared/types.js';
 import { TMDB_LANGUAGES } from '../../../shared/tmdb-languages.js';
+import { TMDB_REGIONS } from '../../../shared/tmdb-regions.js';
 import { api, ApiError } from '../../api.js';
 import { Await } from '../../components/Await.js';
 import { Checkbox } from '../../components/Checkbox.js';
@@ -39,6 +40,7 @@ function Form({ data, onSaved }: { data: Loaded; onSaved: (s: SettingsView) => v
   const [followed, setFollowed] = useState<string[]>(settings.completionNetworks);
   const [seedCopy, setSeedCopy] = useState(settings.completionSeedCopy);
   const [language, setLanguage] = useState(settings.tmdbLanguage);
+  const [region, setRegion] = useState(settings.completionRegion);
   const [saved, setSaved] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -47,7 +49,8 @@ function Form({ data, onSaved }: { data: Loaded; onSaved: (s: SettingsView) => v
     followed.length !== settings.completionNetworks.length ||
     followed.some((id) => !settings.completionNetworks.includes(id)) ||
     seedCopy !== settings.completionSeedCopy ||
-    language !== settings.tmdbLanguage;
+    language !== settings.tmdbLanguage ||
+    region !== settings.completionRegion;
 
   function toggle(id: string, on: boolean) {
     setFollowed((list) => (on ? [...list, id] : list.filter((x) => x !== id)));
@@ -61,11 +64,12 @@ function Form({ data, onSaved }: { data: Loaded; onSaved: (s: SettingsView) => v
     try {
       // The server keeps the order of the list, which is the order of the cards.
       const ordered = state.networks.map((n) => n.id).filter((id) => followed.includes(id));
-      const next = await api<SettingsView>('/api/settings', { method: 'PATCH', body: { completionNetworks: ordered, completionSeedCopy: seedCopy, tmdbLanguage: language } });
+      const next = await api<SettingsView>('/api/settings', { method: 'PATCH', body: { completionNetworks: ordered, completionSeedCopy: seedCopy, tmdbLanguage: language, completionRegion: region } });
       onSaved(next);
       setFollowed(next.completionNetworks);
       setSeedCopy(next.completionSeedCopy);
       setLanguage(next.tmdbLanguage);
+      setRegion(next.completionRegion);
       setSaved(true);
     } catch (e) {
       setError(e instanceof ApiError ? e.message : messageOf(e));
@@ -87,6 +91,25 @@ function Form({ data, onSaved }: { data: Loaded; onSaved: (s: SettingsView) => v
           <Checkbox key={n.id} label={n.name} checked={followed.includes(n.id)} onCheckedChange={(on) => toggle(n.id, on)} />
         ))}
       </fieldset>
+      <div className="mb-3 flex flex-col gap-1.5">
+        <Label htmlFor="completion-region">Country for movie catalogues</Label>
+        <NativeSelect
+          id="completion-region"
+          className="h-10 max-w-sm border-line-strong"
+          value={region}
+          onChange={(e) => {
+            setRegion(e.target.value);
+            setSaved(false);
+          }}
+        >
+          {TMDB_REGIONS.map((item) => (
+            <option key={item.code} value={item.code}>
+              {item.label}
+            </option>
+          ))}
+        </NativeSelect>
+        <p className={hint}>Each network lists different movies from one country to another. Series are the same everywhere.</p>
+      </div>
       <div className="mb-3 flex flex-col gap-1.5">
         <Label htmlFor="tmdb-language">TMDB content language</Label>
         <NativeSelect

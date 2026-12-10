@@ -4,6 +4,7 @@ import type { SonderCatalog, SonderCatalogTitle } from '../../shared/types.js';
 import { cachedRead, cacheScope, expireRead, LIBRARY_READ_TTL_MS, LIBRARY_STALE_MS, secretFingerprint } from '../library/read-cache.js';
 import { getSettings } from '../settings.js';
 import { DEFAULT_TMDB_LANGUAGE, isTmdbLanguage } from '../../shared/tmdb-languages.js';
+import { DEFAULT_TMDB_REGION, isTmdbRegion, type TmdbRegion } from '../../shared/tmdb-regions.js';
 import { SonderError } from './errors.js';
 import { readEmptyTitles, type EmptyTitle } from './held.js';
 import { networkById } from './networks.js';
@@ -36,10 +37,17 @@ export function tmdbCredentials(db: Db, key: Buffer): IntegrationCredentials {
 const LOGO_TTL_MS = 24 * 60 * 60 * 1000;
 
 /** The logos of the providers, or none when TMDB does not give them: a network then shows its initial. */
+/** The country the film catalogues are read for. */
+const regionOf = (db: Db): TmdbRegion => {
+  const stored = getSettings(db).completionRegion;
+  return isTmdbRegion(stored) ? stored : DEFAULT_TMDB_REGION;
+};
+
 export async function readLogos(db: Db, key: Buffer, fetchImpl?: typeof fetch): Promise<Map<number, string>> {
   try {
     const cfg = tmdbCredentials(db, key);
-    return await cachedRead(cacheScope(fetchImpl), `tmdb:logos:${secretFingerprint(`${cfg.url}\0${cfg.secret}`)}`, LOGO_TTL_MS, () => providerLogos(cfg, fetchImpl), Date.now, LIBRARY_STALE_MS);
+    const region = regionOf(db);
+    return await cachedRead(cacheScope(fetchImpl), `tmdb:logos:${secretFingerprint(`${cfg.url}\0${cfg.secret}`)}:${region}`, LOGO_TTL_MS, () => providerLogos(cfg, fetchImpl, region), Date.now, LIBRARY_STALE_MS);
   } catch (e) {
     if (e instanceof SonderError) return new Map();
     throw e;
@@ -133,15 +141,16 @@ export async function readCatalog(db: Db, key: Buffer, networkId: string, fetchI
   // The network is read once for a few minutes: opening the page, then confirming an add, is one read. What the library holds is looked up each time.
   const stored = getSettings(db).tmdbLanguage;
   const language = isTmdbLanguage(stored) ? stored : DEFAULT_TMDB_LANGUAGE;
+  const region = regionOf(db);
   const scope = cacheScope(fetchImpl);
-  // The language is part of the key: the next read after a change asks TMDB again, and does not reuse the previous titles.
-  const cacheKey = `tmdb:catalog:${secretFingerprint(`${cfg.url}\0${cfg.secret}`)}:${network.id}:${language}`;
+  // Language and country are part of the key: the next read after a change asks TMDB again, and does not reuse the previous titles.
+  const cacheKey = `tmdb:catalog:${secretFingerprint(`${cfg.url}\0${cfg.secret}`)}:${network.id}:${language}:${region}`;
   if (fresh) expireRead(scope, cacheKey);
   const found = await cachedRead(
     scope,
     cacheKey,
     LIBRARY_READ_TTL_MS,
-    () => discoverNetwork(cfg, network, fetchImpl, language),
+    () => discoverNetwork(cfg, network, fetchImpl, language, region),
     Date.now,
     LIBRARY_STALE_MS,
   );

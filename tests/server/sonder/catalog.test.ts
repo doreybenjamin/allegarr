@@ -138,4 +138,23 @@ describe('readCatalog', () => {
     expect((db.prepare('SELECT title FROM sonder_items').get() as { title: string }).title).toBe('From Radarr');
     expect((db.prepare('SELECT title FROM titles').get() as { title: string }).title).toBe('From Radarr');
   });
+
+  it('reads films in the chosen country, and asks again after a change', async () => {
+    const db = await dbWithAccount();
+    upsertIntegration(db, KEY, { service: 'tmdb', baseUrl: 'https://api.themoviedb.org', secret: 'tmdb-key-region' });
+    const films: string[] = [];
+    const series: (string | null)[] = [];
+    const fetchImpl = (async (input: string) => {
+      const url = new URL(String(input));
+      if (url.pathname.endsWith('/movie')) films.push(`${url.searchParams.get('watch_region')} ${url.searchParams.get('with_watch_providers')}`);
+      else series.push(url.searchParams.get('watch_region'));
+      return Response.json({ page: 1, total_pages: 1, results: [] });
+    }) as unknown as typeof fetch;
+    await readCatalog(db, KEY, 'prime-video', fetchImpl);
+    updateSettings(db, { completionRegion: 'US' });
+    await readCatalog(db, KEY, 'prime-video', fetchImpl);
+    // Prime Video has one provider number in some countries and another elsewhere: both are asked.
+    expect(films).toEqual(['FR 9|119', 'US 9|119']);
+    expect(series).toEqual([null, null]);
+  });
 });

@@ -31,6 +31,7 @@ type NumericKey = Exclude<
   | 'completionNetworks'
   | 'completionSeedCopy'
   | 'tmdbLanguage'
+  | 'completionRegion'
 >;
 
 interface NumberSetting {

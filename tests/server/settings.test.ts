@@ -9,7 +9,7 @@ describe('settings', () => {
       searchPauseSeconds: 30, rescanAfterDays: 60, maxConsecutiveErrors: 5, seasonPacksOnly: true, allowLowerResolution: false, excludedTerms: [], excludedIndexers: [], maxScoreDrop: 50,
       movieByWeight: false, movie2160MinGbPerHour: 12, movie2160MaxGbPerHour: 20, movie1080MinGbPerHour: 4, movie1080MaxGbPerHour: 8,
       seedMinDays: 30, cleanupCategories: ['radarr', 'sonarr'], cleanupAuto: false, cleanupAutoDeleteFiles: false,
-      libraryWatchPercent: 85, libraryRatingMax: 4, libraryWatchUserIds: [], completionNetworks: [], completionSeedCopy: true, tmdbLanguage: 'en-US',
+      libraryWatchPercent: 85, libraryRatingMax: 4, libraryWatchUserIds: [], completionNetworks: [], completionSeedCopy: true, completionRegion: 'FR', tmdbLanguage: 'en-US',
     });
   });
 
@@ -46,6 +46,17 @@ describe('settings', () => {
     const call = () => updateSettings(openDb(':memory:'), patch as never);
     expect(call).toThrow(field);
     expect(call).toThrow(SettingsValidationError);
+  });
+
+  describe('completionRegion', () => {
+    it('is France by default, and takes a listed country only', () => {
+      const db = openDb(':memory:');
+      expect(getSettings(db).completionRegion).toBe('FR');
+      expect(updateSettings(db, { completionRegion: 'US' }).completionRegion).toBe('US');
+      expect(() => updateSettings(db, { completionRegion: 'XX' })).toThrow('completionRegion');
+      expect(() => updateSettings(db, { completionRegion: 'us' })).toThrow(SettingsValidationError);
+      expect(getSettings(db).completionRegion).toBe('US');
+    });
   });
 
   describe('tmdbLanguage', () => {

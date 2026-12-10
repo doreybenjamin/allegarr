@@ -4,7 +4,8 @@ import type { IntegrationCredentials } from '../integrations/store.js';
 import type { SonderCatalogTitle } from '../../shared/types.js';
 import { SonderError } from './errors.js';
 import { DEFAULT_TMDB_LANGUAGE, type TmdbLanguage } from '../../shared/tmdb-languages.js';
-import { WATCH_REGION, type Network } from './networks.js';
+import { type Network } from './networks.js';
+import { DEFAULT_TMDB_REGION, type TmdbRegion } from '../../shared/tmdb-regions.js';
 
 /** Pages read per list. Beyond that the catalogue says it is cut short. */
 export const MAX_PAGES = 15;
@@ -137,18 +138,19 @@ export async function discoverNetwork(
   network: Network,
   fetchImpl: typeof fetch = fetch,
   language: TmdbLanguage = DEFAULT_TMDB_LANGUAGE,
+  region: TmdbRegion = DEFAULT_TMDB_REGION,
 ): Promise<{ movies: Listed; series: Listed }> {
   const common = { language, include_adult: 'false' };
   const [movies, series] = await Promise.all([
-    listAll(cfg, 'discover/movie', { ...common, sort_by: 'title.asc', with_watch_providers: String(network.movieProviderId), watch_region: WATCH_REGION }, 'title', 'release_date', fetchImpl),
+    listAll(cfg, 'discover/movie', { ...common, sort_by: 'title.asc', with_watch_providers: network.movieProviderIds.join('|'), watch_region: region }, 'title', 'release_date', fetchImpl),
     listAll(cfg, 'discover/tv', { ...common, sort_by: 'name.asc', with_networks: network.tvNetworkIds.join('|') }, 'name', 'first_air_date', fetchImpl),
   ]);
   return { movies, series };
 }
 
 /** The logo of each film provider in the region, by its number. A path that is not a plain file name is left out. */
-export async function providerLogos(cfg: IntegrationCredentials, fetchImpl: typeof fetch = fetch): Promise<Map<number, string>> {
-  const body = await getJson(cfg, 'watch/providers/movie', { watch_region: WATCH_REGION }, fetchImpl);
+export async function providerLogos(cfg: IntegrationCredentials, fetchImpl: typeof fetch = fetch, region: TmdbRegion = DEFAULT_TMDB_REGION): Promise<Map<number, string>> {
+  const body = await getJson(cfg, 'watch/providers/movie', { watch_region: region }, fetchImpl);
   if (!isRecord(body) || !Array.isArray(body.results)) throw new SonderError('TMDB', 'Unexpected response from TMDB.');
   const logos = new Map<number, string>();
   for (const raw of body.results) {

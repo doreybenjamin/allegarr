@@ -80,6 +80,7 @@ export interface SettingsView {
   completionSeedCopy: boolean;
   /** Language asked of TMDB for catalogue titles. */
   tmdbLanguage: string;
+  completionRegion: string;
 }
 
 export interface AuditEntry {

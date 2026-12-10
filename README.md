@@ -65,7 +65,7 @@ Completion compares your library with the catalogue of the streaming networks yo
 3. **What would be left:** the free space on your download disk afterwards, while the copy seeds and once it is gone.
 4. **Download when you decide:** one release, one click.
 
-Movies are listed from each network's catalogue in France; series are not tied to a country.
+Movies are listed from each network's catalogue in the country you choose in *Settings → Completion* (France by default); series are not tied to a country.
 
 ![Completion: three followed networks with their completion and the space still needed](docs/screenshots/completion.png)
 

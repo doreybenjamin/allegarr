@@ -41,6 +41,7 @@ const settingsPatch = z
     completionNetworks: z.array(z.string()),
     completionSeedCopy: z.boolean(),
     tmdbLanguage: z.string(),
+    completionRegion: z.string(),
   })
   .partial()
   .strict();

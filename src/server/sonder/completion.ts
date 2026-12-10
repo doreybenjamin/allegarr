@@ -228,5 +228,5 @@ export async function readCompletion(
     }),
   );
   const logos = await logosRead;
-  return { tmdb, networks: networks.map((n, i) => ({ ...n, logo: logos.get(followed[i]!.movieProviderId) ?? null })) };
+  return { tmdb, networks: networks.map((n, i) => ({ ...n, logo: followed[i]!.movieProviderIds.map((id) => logos.get(id)).find(Boolean) ?? null })) };
 }

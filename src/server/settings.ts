@@ -1,5 +1,6 @@
 import type { Db } from './db/index.js';
 import { DEFAULT_TMDB_LANGUAGE, isTmdbLanguage } from '../shared/tmdb-languages.js';
+import { DEFAULT_TMDB_REGION, isTmdbRegion } from '../shared/tmdb-regions.js';
 import { networkById } from './sonder/networks.js';
 import { indexerId } from './selection/excluded-indexers.js';
 import { termTokens } from './selection/excluded-terms.js';
@@ -47,6 +48,8 @@ export interface Settings {
   completionSeedCopy: boolean;
   /** Language TMDB uses for catalogue titles. Does not rewrite titles already stored from Radarr, Sonarr or Plex. */
   tmdbLanguage: string;
+  /** Country the Completion film catalogues are read for. Series are filed by network, with no country. */
+  completionRegion: string;
 }
 
 const MAX_CATEGORIES = 20;
@@ -100,6 +103,7 @@ const DEFAULTS: Settings = {
   completionNetworks: [],
   completionSeedCopy: true,
   tmdbLanguage: DEFAULT_TMDB_LANGUAGE,
+  completionRegion: DEFAULT_TMDB_REGION,
 };
 
 // [min, max, integer only]
@@ -208,6 +212,9 @@ function validate(s: Settings): void {
   }
   if (typeof s.tmdbLanguage !== 'string' || !isTmdbLanguage(s.tmdbLanguage)) {
     throw new SettingsValidationError('tmdbLanguage', 'must be a known TMDB language');
+  }
+  if (typeof s.completionRegion !== 'string' || !isTmdbRegion(s.completionRegion)) {
+    throw new SettingsValidationError('completionRegion', 'must be a listed country');
   }
   for (const res of ['2160', '1080'] as const) {
     if (s[`movie${res}MinGbPerHour`] >= s[`movie${res}MaxGbPerHour`]) {

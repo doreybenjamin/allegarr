@@ -64,6 +64,7 @@ export const settings: SettingsView = {
   completionNetworks: [],
   completionSeedCopy: true,
   tmdbLanguage: 'en-US',
+  completionRegion: 'FR',
 };
 
 export const me = { username: 'ben', totpEnabled: false, sessionId: 1 };
