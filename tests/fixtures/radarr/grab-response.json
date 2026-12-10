@@ -1,0 +1,21 @@
+{
+  "guid": "guid-1",
+  "customFormatScore": 0,
+  "qualityWeight": 0,
+  "age": 0,
+  "ageHours": 0,
+  "ageMinutes": 0,
+  "size": 0,
+  "indexerId": 49,
+  "sceneSource": false,
+  "approved": false,
+  "temporarilyRejected": false,
+  "rejected": false,
+  "tmdbId": 0,
+  "imdbId": 0,
+  "publishDate": "0001-01-01T00:00:00Z",
+  "movieRequested": false,
+  "downloadAllowed": false,
+  "releaseWeight": 0,
+  "protocol": "unknown"
+}

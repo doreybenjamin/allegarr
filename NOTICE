@@ -1,0 +1,8 @@
+Allegarr
+Copyright 2026 Dorey Benjamin
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party material bundled in the Docker image and the web build:
+- Inter (@fontsource-variable/inter), SIL Open Font License 1.1.
+- The npm dependencies listed in pnpm-lock.yaml, each under its own licence.

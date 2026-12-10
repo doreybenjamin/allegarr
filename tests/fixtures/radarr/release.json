@@ -1,0 +1,5459 @@
+[
+  {
+    "guid": "guid-1",
+    "quality": {
+      "quality": {
+        "id": 22,
+        "name": "BR-DISK",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "brdisk"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2401,
+    "age": 31,
+    "ageHours": 755.2794089494445,
+    "ageMinutes": 45316.764536975,
+    "size": 40708217850,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.1080p.BDMV.BluRay.TrueHD.5.1.AVC-HYPERION",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "BR-DISK is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-06T10:48:37Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 0,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 16,
+    "leechers": 16,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-2",
+    "quality": {
+      "quality": {
+        "id": 22,
+        "name": "BR-DISK",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "brdisk"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2401,
+    "age": 5,
+    "ageHours": 132.00579786433335,
+    "ageMinutes": 7920.34787186,
+    "size": 40708217850,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFi.1080p.Full.BluRay.TrueHD.5.1.AVC-HYPERION",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "BR-DISK is not wanted in profile",
+      "Raw Bluray/DVD release",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-11-01T10:05:02Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 1,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 5,
+    "leechers": 5,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-3",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2301,
+    "age": 31,
+    "ageHours": 759.0357978690555,
+    "ageMinutes": 45542.147872145,
+    "size": 79014544825,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.UHD.BluRay.Remux.Custom.SDR.TrueHD.Atmos.7.1.HEVC-HYPERION.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-06T07:03:14Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 2,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 16,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-4",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2301,
+    "age": 32,
+    "ageHours": 772.5302423155277,
+    "ageMinutes": 46351.81453893166,
+    "size": 79014544825,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.UHD.BluRay.Remux.Custom.SDR.TrueHD.Atmos.7.1.HEVC-HYPERION",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-05T17:33:34Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 3,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 85,
+    "leechers": 85,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-5",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2301,
+    "age": 29,
+    "ageHours": 696.7546867621111,
+    "ageMinutes": 41805.281205726664,
+    "size": 79014544825,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFI.2160p.Bluray.Remux.10bits.Custom.SDR.TrueHD.Atmos.7.1.HEVC-HYPERION",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-08T21:20:06Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 4,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 18,
+    "leechers": 18,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-6",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2301,
+    "age": 32,
+    "ageHours": 768.5199645411944,
+    "ageMinutes": 46111.197872473334,
+    "size": 79014544825,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.UHD.BluRay.Remux.Custom.SDR.TrueHD.Atmos.7.1.HEVC-HYPERION",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-05T21:34:11Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 5,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 16,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-7",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2301,
+    "age": 31,
+    "ageHours": 754.7085756540556,
+    "ageMinutes": 45282.514539245,
+    "size": 79014544825,
+    "indexerId": 53,
+    "indexer": "Indexeur E (Prowlarr)",
+    "releaseGroup": "HYPERION",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.UHD.BluRay.Remux.Custom.SDR.TrueHD.Atmos.7.1.HEVC-HYPERION.mkv",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265"
+    ],
+    "publishDate": "2026-10-06T11:22:52Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 6,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 22,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": [
+      "G_Freeleech"
+    ]
+  },
+  {
+    "guid": "guid-8",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 2301,
+    "age": 29,
+    "ageHours": 697.0321867664723,
+    "ageMinutes": 41821.93120599,
+    "size": 75187183767,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "HDT",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.2160p.Bluray.Remux.10bits.TrueHD.Atmos.7.1.H265-HDT",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile"
+    ],
+    "publishDate": "2026-10-08T21:03:27Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 7,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 8,
+    "leechers": 8,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-9",
+    "quality": {
+      "quality": {
+        "id": 31,
+        "name": "Remux-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 2301,
+    "age": 32,
+    "ageHours": 773.2219089903612,
+    "ageMinutes": 46393.314539423336,
+    "size": 75187183767,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "HDT",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.2160p.UHD.Bluray.Remux.TrueHD.7.1.Atmos.SDR.HEVC-HDT",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Remux-2160p is not wanted in profile",
+      "Does not contain one of the required terms: 265",
+      "Not enough seeders: 3. Minimum seeders: 4"
+    ],
+    "publishDate": "2026-10-05T16:52:04Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 8,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 3,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-10",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 125,
+    "qualityWeight": 2201,
+    "age": 25,
+    "ageHours": 623.6610756608055,
+    "ageMinutes": 37419.66453965,
+    "size": 11614185459,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "D4RK",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFF.2160p.BluRay.4KLight.EAC3.7.1.x265-D4RK",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats 4K Light, FRENCH, MULTI have score 125 below Movie's profile minimum 150"
+    ],
+    "publishDate": "2026-10-11T22:25:43Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 9,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 109,
+    "leechers": 109,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-11",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 125,
+    "qualityWeight": 2201,
+    "age": 25,
+    "ageHours": 616.7257978853333,
+    "ageMinutes": 37003.54787312,
+    "size": 11614185459,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "D4RK",
+    "releaseHash": "",
+    "title": "Colony (2026) MULTi VFF 2160p 10bit 4KLight SDR BluRay x265 DDP 7.1-D4RK",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats 4K Light, FRENCH, MULTI have score 125 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr"
+    ],
+    "publishDate": "2026-10-12T05:21:50Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 10,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 8,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-12",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 75,
+    "qualityWeight": 2201,
+    "age": 31,
+    "ageHours": 756.5194089985556,
+    "ageMinutes": 45391.164539915,
+    "size": 7905563537,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "SpK79",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.BluRay.4KLight.SDR.DDP.5.1.x265-SpK79",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats 4K Light, MULTI have score 75 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr"
+    ],
+    "publishDate": "2026-10-06T09:34:13Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 11,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 261,
+    "leechers": 262,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-13",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 75,
+    "qualityWeight": 2201,
+    "age": 31,
+    "ageHours": 750.3516312226111,
+    "ageMinutes": 45021.097873356666,
+    "size": 12679175763,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "SpK79",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.BluRay.4KLight.SDR.TrueHD.Atmos.7.1.x265-SpK79",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats 4K Light, MULTI have score 75 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr"
+    ],
+    "publishDate": "2026-10-06T15:44:17Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 12,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 116,
+    "leechers": 116,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-14",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 75,
+    "qualityWeight": 2201,
+    "age": 31,
+    "ageHours": 756.0341312241388,
+    "ageMinutes": 45362.04787344833,
+    "size": 7905563537,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "SpK79",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.BluRay.4KLight.SDR.DDP.Atmos.5.1.x265-SpK79",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats 4K Light, MULTI have score 75 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr"
+    ],
+    "publishDate": "2026-10-06T10:03:20Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 13,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 38,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-15",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 75,
+    "qualityWeight": 2201,
+    "age": 18,
+    "ageHours": 444.12413122569444,
+    "ageMinutes": 26647.447873541667,
+    "size": 12679175763,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "SpK79",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFI.2160p.BluRay.4KLight.SDR.TrueHD.Atmos.7.1.x265-SpK79",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats 4K Light, MULTI have score 75 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr"
+    ],
+    "publishDate": "2026-10-19T09:57:56Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 14,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 10,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-16",
+    "quality": {
+      "quality": {
+        "id": 19,
+        "name": "Bluray-2160p",
+        "source": "bluray",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 2201,
+    "age": 0,
+    "ageHours": 2.86607567225,
+    "ageMinutes": 171.96454033666666,
+    "size": 50478390364,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "UKDHD",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.2160p.BluRay.TrueHD.7.1.x265-UKDHD",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "47.0 GB is larger than maximum allowed 21.6 GB (for Colony)",
+      "Custom Formats  have score 0 below Movie's profile minimum 150"
+    ],
+    "publishDate": "2026-11-06T19:13:25Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 15,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 16,
+    "leechers": 18,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-17",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2101,
+    "age": 35,
+    "ageHours": 858.0513534516111,
+    "ageMinutes": 51483.081207096664,
+    "size": 19087293038,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "SUPERFLU",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.2160p.WEB.H265-SUPERFLU.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-10-02T04:02:18Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 16,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 374,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-18",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2101,
+    "age": 35,
+    "ageHours": 842.1832978974444,
+    "ageMinutes": 50530.99787384833,
+    "size": 19087293038,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "SUPERFLU",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFF.2160p.WEB.AC3.5.1.H265-SUPERFLU",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-10-02T19:54:23Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 17,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 188,
+    "leechers": 188,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-19",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "history": {
+      "grabbed": "2026-09-29T12:02:00Z"
+    },
+    "qualityWeight": 2101,
+    "age": 38,
+    "ageHours": 922.8777423435556,
+    "ageMinutes": 55372.664540615,
+    "size": 19087293038,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "SUPERFLU",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFF.2160p.WEB.AC3.5.1.H265-SUPERFLU",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-09-29T11:12:43Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 18,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 148,
+    "leechers": 148,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-20",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "history": {
+      "grabbed": "2026-09-29T13:03:03Z"
+    },
+    "qualityWeight": 2101,
+    "age": 38,
+    "ageHours": 921.8899645671944,
+    "ageMinutes": 55313.39787403167,
+    "size": 20467109834,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "XMEN",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.2160p.WEB-DL.EAC3.5.1.H265-XMEN",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-09-29T12:11:59Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 19,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 66,
+    "leechers": 66,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-21",
+    "quality": {
+      "quality": {
+        "id": 17,
+        "name": "WEBRip-2160p",
+        "source": "webrip",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2101,
+    "age": 38,
+    "ageHours": 920.4105201239722,
+    "ageMinutes": 55224.63120743833,
+    "size": 4930453062,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.2160p.WEBRip.EAC3.5.1.x265-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-09-29T13:40:45Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 20,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 147,
+    "leechers": 148,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-22",
+    "quality": {
+      "quality": {
+        "id": 17,
+        "name": "WEBRip-2160p",
+        "source": "webrip",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2101,
+    "age": 38,
+    "ageHours": 920.4385756811112,
+    "ageMinutes": 55226.31454086667,
+    "size": 4930453062,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.2160p.WEBRip.EAC3.5.1.x265-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-09-29T13:39:04Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 21,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 77,
+    "leechers": 77,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-23",
+    "quality": {
+      "quality": {
+        "id": 17,
+        "name": "WEBRip-2160p",
+        "source": "webrip",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 2101,
+    "age": 38,
+    "ageHours": 917.2977423489444,
+    "ageMinutes": 55037.86454093833,
+    "size": 4930453062,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.2160p.WEBRip.EAC3.5.1.x265-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-09-29T16:47:31Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 22,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 36,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-24",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2101,
+    "age": 35,
+    "ageHours": 842.1905201284723,
+    "ageMinutes": 50531.43120771,
+    "size": 19087293038,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "SUPERFLU",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.2160p.WEB.H265-SUPERFLU",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-10-02T19:53:57Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 23,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 31,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-25",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2101,
+    "age": 11,
+    "ageHours": 277.51246457455557,
+    "ageMinutes": 16650.747874473334,
+    "size": 20929152536,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BTM",
+    "releaseHash": "",
+    "title": "Colony.Gunche.2026.MULTi5.2160p.WEB-DL.EAC3.5.1.H265-BTM",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony Gunche"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-10-26T08:34:38Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 24,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 15,
+    "leechers": 15,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-26",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 2101,
+    "age": 29,
+    "ageHours": 698.8899645756667,
+    "ageMinutes": 41933.39787454,
+    "size": 6542329902,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "WHY7726",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.2160p.WEB.10bits.AC3.5.1.AV1-WHY7726",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk has a equal or higher Custom Format score: 150"
+    ],
+    "publishDate": "2026-10-08T19:11:59Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 25,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 10,
+    "leechers": 10,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-27",
+    "quality": {
+      "quality": {
+        "id": 16,
+        "name": "HDTV-2160p",
+        "source": "tv",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 125,
+    "qualityWeight": 2001,
+    "age": 24,
+    "ageHours": 598.3846867992222,
+    "ageMinutes": 35903.081207953335,
+    "size": 11614185459,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "D4RK",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.2160p.4KLight.10bits.EAC3.7.1.x265-D4RK",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats 4K Light, FRENCH, MULTI have score 125 below Movie's profile minimum 150",
+      "HDTV-2160p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-12T23:42:18Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 26,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 57,
+    "leechers": 57,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-28",
+    "quality": {
+      "quality": {
+        "id": 30,
+        "name": "Remux-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1901,
+    "age": 31,
+    "ageHours": 765.8716312451389,
+    "ageMinutes": 45952.29787470833,
+    "size": 35260955903,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "ALN",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFi.1080p.BLURAY.REMUX.TrueHD.5.1.AVC-ALN",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "32.8 GB is larger than maximum allowed 11.1 GB (for Colony)",
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-1080p is not wanted in profile",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-06T00:13:05Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 27,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 26,
+    "leechers": 26,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-29",
+    "quality": {
+      "quality": {
+        "id": 30,
+        "name": "Remux-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "remux"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1901,
+    "age": 31,
+    "ageHours": 744.9763534688333,
+    "ageMinutes": 44698.58120813,
+    "size": 35260955903,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "ALN",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFi.1080p.BluRay.Remux.AVC.TrueHD.5.1-ALN",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "32.8 GB is larger than maximum allowed 11.1 GB (for Colony)",
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Remux-1080p is not wanted in profile",
+      "Does not contain one of the required terms: 265",
+      "Not enough seeders: 2. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-06T21:06:48Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 28,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 2,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-30",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1801,
+    "age": 38,
+    "ageHours": 928.4580201412778,
+    "ageMinutes": 55707.481208498335,
+    "size": 3273197965,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.BluRay.DDP5.1.x265-[BATGirl].FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-29T05:37:54Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 29,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 599,
+    "leechers": 1,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-31",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "history": {
+      "grabbed": "2026-09-28T12:38:42Z"
+    },
+    "qualityWeight": 1801,
+    "age": 39,
+    "ageHours": 945.9441312625834,
+    "ageMinutes": 56756.647875756666,
+    "size": 3273197965,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.Bluray.10bits.EAC3.5.1.x265-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T12:08:44Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 30,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 273,
+    "leechers": 275,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-32",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1801,
+    "age": 40,
+    "ageHours": 961.7849645976111,
+    "ageMinutes": 57707.09787585666,
+    "size": 23526926299,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "Ulysse",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFF.1080p.BluRay.TrueHD.5.1.x264-Ulysse",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "21.9 GB is larger than maximum allowed 11.1 GB (for Colony)",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-27T20:18:17Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 31,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 205,
+    "leechers": 206,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-33",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1801,
+    "age": 39,
+    "ageHours": 945.9702423770833,
+    "ageMinutes": 56758.214542626665,
+    "size": 3273197965,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.Bluray.10bits.EAC3.5.1.x265-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T12:07:10Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 32,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 81,
+    "leechers": 81,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-34",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1801,
+    "age": 39,
+    "ageHours": 944.4488534901388,
+    "ageMinutes": 56666.931209408336,
+    "size": 3273197965,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.BluRay.DDP5.1.x265-[BATGirl]",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T13:38:27Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 33,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 36,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-35",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1801,
+    "age": 26,
+    "ageHours": 624.6280201587778,
+    "ageMinutes": 37477.681209526665,
+    "size": 2794368221,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "KTH",
+    "releaseHash": "",
+    "title": "Colony.2026.CUSTOM.MULTi.VFI.1080p.10bit.BluRay.SDR.x265.DDP.5.1-KTH.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-11T21:27:42Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 34,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 147,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-36",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 125,
+    "qualityWeight": 1801,
+    "age": 39,
+    "ageHours": 946.1182979380278,
+    "ageMinutes": 56767.09787628167,
+    "size": 3879332293,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BATGirl",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.Bluray.HDLight.AC3.5.1.x264-BATGirl",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats 4K Light, FRENCH, MULTI have score 125 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T11:58:17Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 35,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 49,
+    "leechers": 49,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-37",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 22,
+    "ageHours": 528.1810757170833,
+    "ageMinutes": 31690.864543025,
+    "size": 6355989300,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "TG",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFi.1080p.BluRay.Opus.5.1.AV1-TG",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-15T21:54:31Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 36,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 64,
+    "leechers": 64,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-38",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 26,
+    "ageHours": 624.6549646075277,
+    "ageMinutes": 37479.29787645167,
+    "size": 2794368221,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "KTH",
+    "releaseHash": "",
+    "title": "Colony.2026.CUSTOM.MULTi.VFI.1080p.10bit.BluRay.SDR.x265.DDP.5.1-KTH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-11T21:26:05Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 37,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 55,
+    "leechers": 55,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-39",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 39,
+    "ageHours": 958.5819090534444,
+    "ageMinutes": 57514.91454320833,
+    "size": 23526926299,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "Ulysse",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.1080p.Bluray.TrueHD.5.1.x264-Ulysse",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "21.9 GB is larger than maximum allowed 11.1 GB (for Colony)",
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-27T23:30:28Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 38,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 86,
+    "leechers": 86,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-40",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 26,
+    "ageHours": 624.6513534991944,
+    "ageMinutes": 37479.08120995167,
+    "size": 2794368221,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "KTH",
+    "releaseHash": "",
+    "title": "Colony.2026.CUSTOM.MULTi.VFI.1080p.10bit.BluRay.SDR.x265.DDP.5.1-KTH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-11T21:26:18Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 39,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 19,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-41",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 26,
+    "ageHours": 624.6527423895556,
+    "ageMinutes": 37479.164543375,
+    "size": 2794368221,
+    "indexerId": 53,
+    "indexer": "Indexeur E (Prowlarr)",
+    "releaseGroup": "KTH",
+    "releaseHash": "",
+    "title": "Colony.2026.CUSTOM.MULTi.VFI.1080p.10bit.BluRay.SDR.x265.DDP.5.1-KTH.mkv",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-11T21:26:13Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 40,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 19,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-42",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1801,
+    "age": 40,
+    "ageHours": 962.7282979463333,
+    "ageMinutes": 57763.69787678167,
+    "size": 23526917482,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "Ulysse",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.1080p.BluRay.x264-Ulysse",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "21.9 GB is larger than maximum allowed 11.1 GB (for Colony)",
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-27T19:21:41Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 41,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 19,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-43",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      }
+    ],
+    "customFormatScore": 50,
+    "qualityWeight": 1801,
+    "age": 24,
+    "ageHours": 587.2235757259167,
+    "ageMinutes": 35233.41454355667,
+    "size": 2449335971,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "Batgirl",
+    "releaseHash": "",
+    "title": "Colony.2026.VFF.1080p.Bluray.AAC.5.1.x264-[Batgirl]",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats FRENCH have score 50 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-13T10:51:58Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 42,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 19,
+    "leechers": 19,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-44",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1801,
+    "age": 28,
+    "ageHours": 683.4738535048612,
+    "ageMinutes": 41008.43121029333,
+    "size": 5026082532,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "ROMKENT",
+    "releaseHash": "",
+    "title": "Colony.2026.VFI.1080p.Bluray.mHD.AC3.5.1.x264-ROMKENT",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-09T10:36:57Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 43,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 19,
+    "leechers": 19,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-45",
+    "quality": {
+      "quality": {
+        "id": 7,
+        "name": "Bluray-1080p",
+        "source": "bluray",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      }
+    ],
+    "customFormatScore": -25,
+    "qualityWeight": 1801,
+    "age": 29,
+    "ageHours": 710.7041312839444,
+    "ageMinutes": 42642.24787703833,
+    "size": 5026082532,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "ROMKENT",
+    "releaseHash": "",
+    "title": "Colony.2026.VFI.1080p.BluRay.HDLight.AC3.5.1.x264-ROMKENT",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats 4K Light have score -25 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-08T07:23:08Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 44,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 88,
+    "leechers": 88,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-46",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "history": {
+      "grabbed": "2026-09-28T02:28:32Z"
+    },
+    "qualityWeight": 1702,
+    "age": 35,
+    "ageHours": 845.4982979521388,
+    "ageMinutes": 50729.89787713,
+    "size": 3389479777,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.10.bits.AC3.5.1.x265-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-02T16:35:29Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 45,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1420,
+    "leechers": 1422,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-47",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 35,
+    "ageHours": 845.3835757311389,
+    "ageMinutes": 50723.01454387,
+    "size": 10115472893,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.EAC3.5.1.x264-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-02T16:42:22Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 46,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 190,
+    "leechers": 190,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-48",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 39,
+    "ageHours": 955.6324646215,
+    "ageMinutes": 57337.94787729167,
+    "size": 3389479777,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.10.bits.AC3.5.1.x265-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T02:27:26Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 47,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 313,
+    "leechers": 313,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-49",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 33,
+    "ageHours": 796.3274646228612,
+    "ageMinutes": 47779.647877371666,
+    "size": 10115472893,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.EAC3.5.1.x264-GL0P.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-04T17:45:44Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 48,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 66,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-50",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 8,
+    "ageHours": 197.03496462436112,
+    "ageMinutes": 11822.097877461667,
+    "size": 10115472893,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.EAC3.5.1.x264-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-29T17:03:17Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 49,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 47,
+    "leechers": 47,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-51",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 39,
+    "ageHours": 955.7913535146112,
+    "ageMinutes": 57347.481210876664,
+    "size": 3389479777,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.10.bits.EAC3.5.1.x265-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T02:17:54Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 50,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 133,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-52",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 2,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1702,
+    "age": 39,
+    "ageHours": 945.0377424049167,
+    "ageMinutes": 56702.26454429667,
+    "size": 10115472893,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.PROPER.MULTi.VFF.1080p.WEBRip.EAC3.5.1.x264-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T13:03:07Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 51,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 17,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-53",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 0,
+    "ageHours": 0.64968685075,
+    "ageMinutes": 38.981211046666665,
+    "size": 6770316687,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "SUPPLY",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTI.VFF.1080p.WEB.AC3.5.1.H264-SUPPLY",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-11-06T21:26:24Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 52,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 69,
+    "leechers": 75,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-54",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 30,
+    "ageHours": 739.9063535188334,
+    "ageMinutes": 44394.381211131666,
+    "size": 6770316687,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "SUPPLY",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.1080p.WEB.H264-SUPPLY.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-07T02:11:00Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 53,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 50,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-55",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 30,
+    "ageHours": 732.6860757427778,
+    "ageMinutes": 43961.16454456833,
+    "size": 6770316687,
+    "indexerId": 53,
+    "indexer": "Indexeur E (Prowlarr)",
+    "releaseGroup": "SUPPLY",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.WEB.DD5.1.H264-SUPPLY",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-07T09:24:13Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 54,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 47,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-56",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 39,
+    "ageHours": 937.27440907725,
+    "ageMinutes": 56236.464544635,
+    "size": 6431713525,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.WEBRip.AC3.5.1.x264-GL0P.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T20:48:55Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 55,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 120,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-57",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 39,
+    "ageHours": 959.787742412,
+    "ageMinutes": 57587.264544721664,
+    "size": 6436456124,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.WEBRip.AC3.5.1.x264-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-27T22:18:07Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 56,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 116,
+    "leechers": 116,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-58",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 39,
+    "ageHours": 959.8841313020278,
+    "ageMinutes": 57593.04787812333,
+    "size": 6436456124,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.WEBRip.AC3.5.1.x264-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-27T22:12:20Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 57,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 33,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-59",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 150,
+    "qualityWeight": 1701,
+    "age": 39,
+    "ageHours": 956.6619090815833,
+    "ageMinutes": 57399.71454489667,
+    "size": 3271788232,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.VFF.1080p.WEBRip.10.bits.EAC3.5.1.x265-GL0P",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-28T01:25:40Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 58,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 64,
+    "leechers": 64,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-60",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1701,
+    "age": 28,
+    "ageHours": 687.82329797175,
+    "ageMinutes": 41269.397878305,
+    "size": 6770316687,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "SUPPLY",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.1080p.WEB.AC3.5.1.H264-SUPPLY",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-09T06:15:59Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 59,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 66,
+    "leechers": 66,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-61",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 100,
+    "qualityWeight": 1701,
+    "age": 30,
+    "ageHours": 739.9685757509167,
+    "ageMinutes": 44398.114545055,
+    "size": 6770316687,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "SUPPLY",
+    "releaseHash": "",
+    "title": "Colony.2026.MULTi.1080p.WEB.H264-SUPPLY",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats MULTI have score 100 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-07T02:07:16Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 60,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 32,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-62",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 95,
+    "ageHours": 2286.394964641222,
+    "ageMinutes": 137183.697878475,
+    "size": 7098303613,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "7FANS",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEB.AAC.2.0.H264-7FANS",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-03T15:41:41Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 61,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 526,
+    "leechers": 2,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-63",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "history": {
+      "grabbed": "2026-08-07T21:33:19Z"
+    },
+    "qualityWeight": 1701,
+    "age": 101,
+    "ageHours": 2428.491353531778,
+    "ageMinutes": 145709.48121190834,
+    "size": 7098303613,
+    "indexerId": 49,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "7FANS",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEB.AAC.2.0.H264-7FANS",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-07-28T17:35:54Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 62,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 254,
+    "leechers": 255,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-64",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 74,
+    "ageHours": 1790.1149646439721,
+    "ageMinutes": 107406.89787863834,
+    "size": 3304435374,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "Maxadonf",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEBRip.AAC.2.0.x265-Maxadonf",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-24T07:58:29Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 63,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 275,
+    "leechers": 275,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-65",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 81,
+    "ageHours": 1955.2899646452222,
+    "ageMinutes": 117317.39787871334,
+    "size": 7098303613,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "7FANS",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEB.AAC.2.0.H264-7FANS",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-17T10:47:59Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 64,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 41,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-66",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 99,
+    "ageHours": 2390.511909091889,
+    "ageMinutes": 143430.714545515,
+    "size": 2137837338,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "XMEN",
+    "releaseHash": "",
+    "title": "Colony.Gunche.2026.2026.VOSTFR.1080p.WEBRip.10bits.AC3.2.0.x265-XMEN",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony Gunche 2026"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-07-30T07:34:40Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 65,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 72,
+    "leechers": 72,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-67",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 93,
+    "ageHours": 2235.203575759667,
+    "ageMinutes": 134112.21454558166,
+    "size": 1961252084,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "Ash",
+    "releaseHash": "",
+    "title": "Colony.2026.KOREAN.VOSTFR.1080p.WEBRip.AAC.x265-Ash",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-05T18:53:10Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 66,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 240,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-68",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 101,
+    "ageHours": 2432.68190909425,
+    "ageMinutes": 145960.91454565668,
+    "size": 1793392667,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "FaS",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEBRip.10bits.AAC.2.0.x265-FaS",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-07-28T13:24:28Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 67,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 92,
+    "leechers": 92,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-69",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 95,
+    "ageHours": 2296.5852424287777,
+    "ageMinutes": 137795.11454572665,
+    "size": 7098304156,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEB-DL.AAC.2.0.H264",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-03T05:30:16Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 68,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 17,
+    "leechers": 17,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-70",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 97,
+    "ageHours": 2332.809964652167,
+    "ageMinutes": 139968.59787913,
+    "size": 7098305807,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "musidingue",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEB-DL.AAC.2.0.H264-musidingue",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-08-01T17:16:47Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 69,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 24,
+    "leechers": 24,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-71",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 101,
+    "ageHours": 2439.1999646535,
+    "ageMinutes": 146351.99787921167,
+    "size": 1793392892,
+    "indexerId": 51,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "FaS",
+    "releaseHash": "",
+    "title": "Colony.2026.VOSTFR.1080p.WEBRip.10bits.AAC.2.0.x265-FaS",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-07-28T06:53:23Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 70,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 20,
+    "leechers": 20,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-72",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 35,
+    "ageHours": 847.7719090989444,
+    "ageMinutes": 50866.31454593833,
+    "size": 3304435374,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "Maxadonf",
+    "releaseHash": "",
+    "title": "Colony.2026.Vostfr.1080P.Webrip.x265-Maxadonf",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-02T14:19:04Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 71,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 20,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-73",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 29,
+    "ageHours": 709.1799646559167,
+    "ageMinutes": 42550.797879355,
+    "size": 1793392667,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseHash": "",
+    "title": "Colony.2026.1080p.WEBRip.10bit.AAC2.0.x265.VOSTFR",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-08T08:54:35Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 72,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 10,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-74",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webrip",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 65,
+    "ageHours": 1583.80885354625,
+    "ageMinutes": 95028.53121277667,
+    "size": 1961252084,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "Ash",
+    "releaseHash": "",
+    "title": "Colony.2026.KOREAN.VOSTFR.1080p.WEBRip.AAC.x265-Ash",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-09-01T22:16:51Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 73,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 20,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-75",
+    "quality": {
+      "quality": {
+        "id": 9,
+        "name": "HDTV-1080p",
+        "source": "tv",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1601,
+    "age": 26,
+    "ageHours": 630.051353548,
+    "ageMinutes": 37803.08121288,
+    "size": 3521849145,
+    "indexerId": 52,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "mHDgz",
+    "releaseHash": "",
+    "title": "Colony.2026.1080p.FR.KO.X264.AC3-mHDgz",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 0,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Does not contain one of the required terms: 265",
+      "Not enough seeders: 3. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-11T16:02:18Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 74,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 3,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-76",
+    "quality": {
+      "quality": {
+        "id": 21,
+        "name": "Bluray-576p",
+        "source": "bluray",
+        "resolution": 576,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1201,
+    "age": 18,
+    "ageHours": 443.2266313271667,
+    "ageMinutes": 26593.59787963,
+    "size": 4426575949,
+    "indexerId": 53,
+    "indexer": "Indexeur E (Prowlarr)",
+    "releaseGroup": "Slope",
+    "releaseHash": "",
+    "title": "Colony.2026.576p.UHD.BluRay.DD5.1.x264-Slope.mkv",
+    "sceneSource": false,
+    "movieTitles": [
+      "Colony"
+    ],
+    "languages": [
+      {
+        "id": 21,
+        "name": "Korean"
+      }
+    ],
+    "mappedMovieId": 2714,
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 1375646,
+    "imdbId": 34385135,
+    "rejections": [
+      "Custom Formats  have score 0 below Movie's profile minimum 150",
+      "Bluray-576p is not wanted in profile",
+      "Does not contain one of the required terms: 265",
+      "Not enough seeders: 2. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBDL-2160p v1"
+    ],
+    "publishDate": "2026-10-19T10:51:47Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 75,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 2,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-77",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 32,
+    "ageHours": 772.4138535506111,
+    "ageMinutes": 46344.83121303667,
+    "size": 3847197342,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "Slay3R",
+    "releaseHash": "",
+    "title": "Spider-Man.Brand.New.Day.2026.MULTi.TRUEFRENCH.1080p.WEB-DL.H265-Slay3R.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Spider-Man Brand New Day"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Unknown Movie. Unable to match to correct movie using release title."
+    ],
+    "publishDate": "2026-10-05T17:40:33Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": false,
+    "downloadAllowed": false,
+    "releaseWeight": 76,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 2044,
+    "leechers": 1,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-78",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "webdl",
+        "resolution": 2160,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 2101,
+    "age": 32,
+    "ageHours": 772.2494091076111,
+    "ageMinutes": 46334.96454645833,
+    "size": 9942849290,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "Slay3R",
+    "releaseHash": "",
+    "title": "Spider-Man.Brand.New.Day.2026.MULTi.TRUEFRENCH.2160p.4Klight.HDR.DV.WEB-DL.H265-Slay3R.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "Spider-Man Brand New Day"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Unknown Movie. Unable to match to correct movie using release title."
+    ],
+    "publishDate": "2026-10-05T17:50:25Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": false,
+    "downloadAllowed": false,
+    "releaseWeight": 77,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1703,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": []
+  },
+  {
+    "guid": "guid-79",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "webdl",
+        "resolution": 1080,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [],
+    "customFormatScore": 0,
+    "qualityWeight": 1701,
+    "age": 8,
+    "ageHours": 214.62079799805556,
+    "ageMinutes": 12877.247879885,
+    "size": 3050835953,
+    "indexerId": 50,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "GL0P",
+    "releaseHash": "",
+    "title": "La.Bataille.de.Gaulle.J.Ecris.Ton.Nom.2026.VFF.1080p.WEB.EAC3.5.1.H265-GL0P.FRENCH",
+    "sceneSource": false,
+    "movieTitles": [
+      "La Bataille de Gaulle J. Ecris Ton Nom"
+    ],
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tmdbId": 0,
+    "imdbId": 0,
+    "rejections": [
+      "Unknown Movie. Unable to match to correct movie using release title."
+    ],
+    "publishDate": "2026-10-28T23:28:08Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "movieRequested": false,
+    "downloadAllowed": false,
+    "releaseWeight": 78,
+    "edition": "",
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1249,
+    "leechers": 2,
+    "protocol": "torrent",
+    "indexerFlags": []
+  }
+]

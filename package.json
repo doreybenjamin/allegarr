@@ -1,0 +1,61 @@
+{
+  "name": "allegarr",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/doreybenjamin/allegarr#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/doreybenjamin/allegarr.git" },
+  "bugs": { "url": "https://github.com/doreybenjamin/allegarr/issues" },
+  "type": "module",
+  "packageManager": "pnpm@11.22.0",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env src/server/main.ts",
+    "build": "tsc -p tsconfig.build.json && vite build",
+    "start": "node dist/server/main.js",
+    "local": "pnpm build && node --env-file-if-exists=.env dist/server/main.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "audit": "pnpm audit --prod",
+    "demo": "pnpm build && tsx scripts/demo/run.ts",
+    "probe": "tsx --env-file-if-exists=.env scripts/probe.ts",
+    "dev:web": "vite"
+  },
+  "dependencies": {
+    "@hono/node-server": "2.1.6",
+    "@node-rs/argon2": "2.2.2",
+    "@radix-ui/react-checkbox": "1.4.1",
+    "@radix-ui/react-slot": "1.5.0",
+    "@radix-ui/react-switch": "1.4.1",
+    "@radix-ui/react-tabs": "1.2.1",
+    "better-sqlite3": "13.0.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "hono": "4.13.16",
+    "otplib": "13.6.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "3.7.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "5.3.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@testing-library/dom": "10.4.2",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/user-event": "14.6.8",
+    "@types/better-sqlite3": "9.6.0",
+    "@types/node": "22.20.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.2.1",
+    "jsdom": "31.0.0",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.3.6",
+    "vitest": "5.1.0"
+  }
+}

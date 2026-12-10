@@ -1,0 +1,26 @@
+node_modules/
+dist/
+coverage/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code local permissions (can contain secrets from approved commands)
+.claude/settings.local.json
+
+# Local data
+data/
+.demo/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-wal
+*.db-shm
+
+# Local probe state (guid mapping, may hold passkeys)
+.superpowers/probe/
+
+# Impeccable design skill working files (local to the author)
+.impeccable/

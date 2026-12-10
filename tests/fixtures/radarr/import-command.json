@@ -1,0 +1,59 @@
+{
+  "name": "ManualImport",
+  "commandName": "Manual Import",
+  "body": {
+    "files": [
+      {
+        "path": "REDACTED",
+        "quality": {
+          "quality": {
+            "id": 17,
+            "name": "WEBRip-2160p",
+            "source": "webrip",
+            "resolution": 2160,
+            "modifier": "none"
+          },
+          "revision": {
+            "version": 1,
+            "real": 0,
+            "isRepack": false
+          }
+        },
+        "languages": [
+          {
+            "id": 2,
+            "name": "French"
+          },
+          {
+            "id": 21,
+            "name": "Korean"
+          }
+        ],
+        "releaseGroup": "BATGirl",
+        "indexerFlags": 0,
+        "downloadId": "REDACTED",
+        "movieId": 2714
+      }
+    ],
+    "sendUpdatesToClient": true,
+    "requiresDiskAccess": true,
+    "importMode": "auto",
+    "updateScheduledTask": true,
+    "isExclusive": false,
+    "isTypeExclusive": false,
+    "isLongRunning": false,
+    "name": "ManualImport",
+    "trigger": "manual",
+    "suppressMessages": false
+  },
+  "priority": "high",
+  "status": "started",
+  "result": "unknown",
+  "queued": "2026-11-06T22:12:20Z",
+  "started": "2026-11-06T22:12:20Z",
+  "trigger": "manual",
+  "stateChangeTime": "2026-11-06T22:12:20Z",
+  "sendUpdatesToClient": true,
+  "updateScheduledTask": true,
+  "id": 1599296
+}

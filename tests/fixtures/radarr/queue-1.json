@@ -1,0 +1,56 @@
+[
+  {
+    "movieId": 2714,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "quality": {
+      "quality": {
+        "id": 12,
+        "name": "WEBRip-480p",
+        "source": "webrip",
+        "resolution": 480,
+        "modifier": "none"
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "4K Light"
+      },
+      {
+        "id": 6,
+        "name": "FRENCH"
+      },
+      {
+        "id": 2,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 125,
+    "size": 4930453062,
+    "title": "Colony.2026.MULTi.VFF.4KLight.SDR.CUSTOM.WEBRip.DDP5.1.x265-[BATGirl].mkv",
+    "estimatedCompletionTime": "2026-11-06T22:22:43Z",
+    "added": "2026-11-06T22:06:49Z",
+    "status": "downloading",
+    "trackedDownloadStatus": "ok",
+    "trackedDownloadState": "downloading",
+    "statusMessages": [],
+    "downloadId": "REDACTED",
+    "protocol": "torrent",
+    "downloadClient": "Client",
+    "downloadClientHasPostImportCategory": false,
+    "indexer": "Indexeur A (Prowlarr)",
+    "sizeleft": 4816977478,
+    "timeleft": "00:15:49",
+    "id": 1801352203
+  }
+]

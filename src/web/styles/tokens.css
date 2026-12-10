@@ -1,0 +1,195 @@
+/* Allegarr tokens: a dense network-console look in the manner of UniFi EdgeOS. Charcoal surfaces, hairline-bordered panels, one blue,
+   small radii, compact type. Light and dark follow the system. Green, red and amber only mean state. */
+:root {
+  color-scheme: light dark;
+
+  /* Surfaces: page, sidebar, cards, and the steps between. */
+  --bg: #f4f5f7;
+  --sidebar: #fff;
+  --panel: #fff;
+  --panel-head: #f8f9fb;
+  --panel-raised: #eef0f4;
+  --panel-raised-hover: #e4e7ed;
+  --fill: rgb(15 23 42 / 0.05);
+  --track: rgb(15 23 42 / 0.09);
+  --line: #e2e5ea;
+  --row-line: #eceef2;
+  --line-strong: #c8cdd5;
+  --row-hover: #f5f7fa;
+  --chip-bg: #eef0f4;
+  --chip-line: transparent;
+  --chip-text: #1a1d23;
+  --scrollbar: #c8cdd5;
+  --selection: rgb(0 111 255 / 0.22);
+  --field-border: #858c98; /* 3:1 against the card, as a control boundary needs */
+  --nav-current: rgb(0 111 255 / 0.09);
+
+  /* Text */
+  --text: #1a1d23;
+  --text-muted: #545b67;
+  --text-dim: #69707c;
+  --on-accent: #fff;
+  --filter: #266ce8; /* the selected pill filter */
+  --on-filter: #fff;
+
+  /* The action. */
+  --primary: #006fff;
+  --primary-hover: #005ad1;
+  --on-primary: #fff;
+  --accent: #0a5bd0;
+  --accent-hover: #0849a6;
+  --accent-wash: rgb(0 111 255 / 0.08);
+  --accent-wash-line: rgb(0 111 255 / 0.3);
+
+  /* States. A fill is for dots and bars, the plain colour is for text. */
+  --ok: #17803a;
+  --ok-fill: #2fb457;
+  --ok-line: rgb(47 180 87 / 0.4);
+  --ok-wash: rgb(47 180 87 / 0.12);
+  --bad: #c7192b;
+  --bad-fill: #e5484d;
+  --bad-text: #b4121f;
+  --bad-wash: rgb(229 72 77 / 0.1);
+  --bad-line: rgb(229 72 77 / 0.4);
+  --warn: #8f5a00;
+  --warn-fill: #f0a020;
+  --warn-wash: rgb(240 160 32 / 0.13);
+  --warn-line: rgb(240 160 32 / 0.5);
+  --warn-chip-bg: rgb(240 160 32 / 0.17);
+  --warn-chip-line: transparent;
+
+  /* Role colors on a replacement choice. Green stays the gain. */
+  --role-gain: #17803a;
+  --role-gain-bg: rgb(47 180 87 / 0.14);
+  --role-gain-line: transparent;
+  --role-gain-strong: #17803a;
+  --role-gain-ink: #fff;
+  --role-warn-strong: #8f5a00;
+  --role-warn-ink: #6f4600;
+  --role-note-low: #b4121f;
+  --role-note-high: #17803a;
+  --role-range-bg: rgb(15 23 42 / 0.05);
+  --role-range-line: transparent;
+  --role-note: #0a5bd0;
+  --role-note-bg: rgb(0 111 255 / 0.09);
+  --role-note-line: transparent;
+  --role-source: #545b67;
+  --role-source-bg: rgb(15 23 42 / 0.05);
+  --role-source-line: transparent;
+  --role-lang: #1a1d23;
+  --role-lang-bg: rgb(15 23 42 / 0.05);
+  --role-lang-line: transparent;
+  --role-1080: #6f4600;
+  --role-1080-bg: rgb(240 160 32 / 0.17);
+  --role-1080-line: transparent;
+  --on-strong: #fff;
+
+  /* Library split: films and series, two hues that never mean a state. */
+  --kind-film: #006fff;
+  --kind-series: #7c5cf0;
+
+  /* Space, on a 4px base */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  --radius-s: 3px;
+  --radius: 4px;
+  --radius-l: 4px;
+  --radius-xl: 4px;
+  --radius-bar: 2px;
+  --radius-count: 3px;
+  --radius-pill: 999px;
+
+  /* Soft depth, as UniFi has it: cards sit on a hairline with a breath of shadow; only floating things lift more. */
+  --shadow-card: none;
+  --shadow-raised: 0 1px 3px rgb(16 24 40 / 0.14), 0 0 0 1px rgb(16 24 40 / 0.04);
+
+  --font: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  --page-width: 120rem;
+  --rail-width: 2.75rem;
+  --topbar-height: 2.75rem;
+  --aside-width: 17.5rem;
+  /* The gain column of the replacement cards, in units of the card list (cqi resolves where it is used). */
+  --gain-col: clamp(8.5rem, 18cqi, 11rem);
+  --sticky-head-lines: 2;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d0e10;
+    --sidebar: #0a0b0d;
+    --panel: #121316;
+    --panel-head: #16171b;
+    --panel-raised: #1e2025;
+    --panel-raised-hover: #282b32;
+    --fill: rgb(180 190 210 / 0.08);
+    --track: rgb(180 190 210 / 0.15);
+    --line: #26282d;
+    --row-line: #1d1f23;
+    --line-strong: #3a3d45;
+    --row-hover: #181a1e;
+    --chip-bg: #26282d;
+    --chip-text: #eceef2;
+    --scrollbar: #3b3e46;
+    --selection: rgb(94 161 255 / 0.35);
+    --field-border: #6f7684;
+    --nav-current: rgb(74 155 255 / 0.16);
+
+    --text: #eceef2;
+    --text-muted: #a8aebb;
+    --text-dim: #868d9a;
+
+    --primary: #1666e8;
+    --primary-hover: #3484ff;
+    --accent: #4a9bff;
+    --accent-hover: #8dbcff;
+    --accent-wash: rgb(94 161 255 / 0.12);
+    --accent-wash-line: rgb(94 161 255 / 0.4);
+
+    --ok: #4ccb72;
+    --ok-fill: #3cc464;
+    --ok-line: rgb(76 203 114 / 0.4);
+    --ok-wash: rgb(76 203 114 / 0.1);
+    --bad: #ff6b72;
+    --bad-fill: #f2555a;
+    --bad-text: #ff9096;
+    --bad-wash: rgb(242 85 90 / 0.13);
+    --bad-line: rgb(242 85 90 / 0.45);
+    --warn: #f5b84a;
+    --warn-fill: #f0a020;
+    --warn-wash: rgb(240 160 32 / 0.12);
+    --warn-line: rgb(240 160 32 / 0.45);
+    --warn-chip-bg: rgb(240 160 32 / 0.16);
+
+    --role-gain: #5ad680;
+    --role-gain-bg: rgb(76 203 114 / 0.14);
+    --role-gain-strong: #4ccb72;
+    --role-gain-ink: #06220f;
+    --role-warn-strong: #f5b84a;
+    --role-warn-ink: #ffd98a;
+    --role-note-low: #ff9096;
+    --role-note-high: #5ad680;
+    --role-range-bg: rgb(180 190 210 / 0.1);
+    --role-note: #8dbcff;
+    --role-note-bg: rgb(94 161 255 / 0.14);
+    --role-source: #a8aebb;
+    --role-source-bg: rgb(180 190 210 / 0.1);
+    --role-lang: #eceef2;
+    --role-lang-bg: rgb(180 190 210 / 0.1);
+    --role-1080: #ffd98a;
+    --role-1080-bg: rgb(240 160 32 / 0.16);
+
+    --kind-film: #6aa8ff;
+    --kind-series: #a994f7;
+
+    --shadow-card: none;
+    --shadow-raised: 0 2px 6px rgb(0 0 0 / 0.55);
+  }
+}

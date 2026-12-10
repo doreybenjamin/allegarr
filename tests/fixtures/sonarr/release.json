@@ -1,0 +1,4581 @@
+[
+  {
+    "guid": "guid-1",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "web",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1501,
+    "age": 228,
+    "ageHours": 5479.608284244111,
+    "ageMinutes": 328776.49705488,
+    "size": 57244356653,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "FRESH",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.resistance.2019.S01.MULTI.VFF.2160p.WEB.DV.HDR10.EAC3.5.1.H265-FRESH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la resistance 2019",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": true,
+    "temporarilyRejected": false,
+    "rejected": false,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [],
+    "publishDate": "2026-03-23T14:25:52Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 0,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 225,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 17,
+    "leechers": 17,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-2",
+    "quality": {
+      "quality": {
+        "id": 17,
+        "name": "WEBRip-2160p",
+        "source": "webRip",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1501,
+    "age": 1287,
+    "ageHours": 30901.488007096388,
+    "ageMinutes": 1854089.2804257832,
+    "size": 78385117200,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTI.2160p.NF.WEBRip.x265.10bit.HDR.DDP5.1.Atmos.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "Not enough seeders: 0. Minimum seeders: 4"
+    ],
+    "publishDate": "2023-04-29T08:33:05Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 1,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 225,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-3",
+    "quality": {
+      "quality": {
+        "id": 18,
+        "name": "WEBDL-2160p",
+        "source": "web",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1501,
+    "age": 60,
+    "ageHours": 1452.0121737819445,
+    "ageMinutes": 87120.73042691666,
+    "size": 57244365926,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "FRESH",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.2019.S01.MULTi.2160p.WEB-DL.10bits.DV.HDR10.EAC3.Atmos.5.1.H265-FRESH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance 2019",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": true,
+    "temporarilyRejected": false,
+    "rejected": false,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [],
+    "publishDate": "2026-09-07T10:01:38Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 2,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 6,
+    "leechers": 6,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-4",
+    "quality": {
+      "quality": {
+        "id": 17,
+        "name": "WEBRip-2160p",
+        "source": "webRip",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1501,
+    "age": 254,
+    "ageHours": 6099.729951561528,
+    "ageMinutes": 365983.79709369165,
+    "size": 78385117200,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTI.2160p.NF.WEBRip.x265.10bit.HDR.DDP5.1.Atmos",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 361549,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Not enough seeders: 3. Minimum seeders: 4"
+    ],
+    "publishDate": "2026-02-25T18:18:34Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 3,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 3,
+    "leechers": 3,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-5",
+    "quality": {
+      "quality": {
+        "id": 16,
+        "name": "HDTV-2160p",
+        "source": "television",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1401,
+    "age": 1156,
+    "ageHours": 27755.70967378497,
+    "ageMinutes": 1665342.5804270983,
+    "size": 57244356653,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "FRESH",
+    "releaseHash": "",
+    "title": "The Dark Crystal: Age of Resistance S01 MULTi 2160p NF DoVi HDR10 WEB DDP 5.1 Atmos h265-FRESH.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal: Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "HDTV-2160p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2023-09-07T10:19:47Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 4,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 225,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-6",
+    "quality": {
+      "quality": {
+        "id": 16,
+        "name": "HDTV-2160p",
+        "source": "television",
+        "resolution": 2160
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1401,
+    "age": 30,
+    "ageHours": 724.5441182309722,
+    "ageMinutes": 43472.64709386,
+    "size": 57244365926,
+    "indexerId": 47,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "FRESH",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.2160p.DV.HDR10.WEB.DDP.5.1.Atmos.H265-FRESH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "HDTV-2160p is not wanted in profile",
+      "Not enough seeders: 3. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-10-07T17:29:43Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 5,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 3,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-7",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2425.6749515652223,
+    "ageMinutes": 145540.497093915,
+    "size": 16183335062,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.resistance.S01.MULTi.VFF.1080p.WEB.SDR.EAC3.5.1.H265-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T20:21:52Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 6,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 225,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 8,
+    "leechers": 8,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-8",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webRip",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 19,
+    "ageHours": 457.39606267755556,
+    "ageMinutes": 27443.763760655,
+    "size": 6820994459,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "REDWOLF77",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.Of.Resistance.S01.MULTI.VFF.1080p.WEBRip.Opus.5.1.AV1-REDWOLF77",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBRip-1080p is not wanted in profile",
+      "Contains these ignored terms: av1",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-10-18T20:38:36Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 7,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 17,
+    "leechers": 18,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-9",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2425.2038404561667,
+    "ageMinutes": 145512.23042737166,
+    "size": 11302059420,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.resistance.S01.MULTi.VFF.1080p.WEB.SDR.EAC3.5.1.AV1-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Contains these ignored terms: av1, sdr",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T20:50:08Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 8,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 9,
+    "leechers": 9,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-10",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 230,
+    "ageHours": 5525.371618234973,
+    "ageMinutes": 331522.2970941,
+    "size": 23314489859,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "ARK01",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.Resistance.2019.S01.MULTi.VFF.1080p.WEB.EAC3.5.1.H264-ARK01",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la Resistance 2019",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-03-21T16:40:04Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 9,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 5,
+    "leechers": 5,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-11",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2424.6607849025277,
+    "ageMinutes": 145479.64709415333,
+    "size": 23507720729,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.resistance.S01.MULTi.VFF.1080p.WEB.EAC3.5.1.x264-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T21:22:43Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 10,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 4,
+    "leechers": 4,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-12",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 2596,
+    "ageHours": 62309.05245156997,
+    "ageMinutes": 3738543.1470941985,
+    "size": 14431714672,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "Gimly26",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.Of.Resistance.S01.MULTI.1080p.NF.WEB.x264-Gimly26.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-09-28T16:59:13Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 11,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-13",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 2625,
+    "ageHours": 63012.969951570776,
+    "ageMinutes": 3780778.197094248,
+    "size": 23314482192,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "ARK01",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.1080p.NF.WEB-DL.DDP5.1.x264-ARK01.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T09:04:10Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 12,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-14",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webRip",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 241,
+    "ageHours": 5804.148284905028,
+    "ageMinutes": 348248.89709430165,
+    "size": 11051415334,
+    "indexerId": 44,
+    "indexer": "Indexeur A (Prowlarr)",
+    "releaseGroup": "TARDiS",
+    "releaseHash": "",
+    "title": "Dark.Crystal.Le.Temps.de.la.resistance.2019.S01.MULTI.VFI.1080p.WEBRip.AC3.5.1.x265-TARDiS",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "Dark Crystal Le Temps de la resistance 2019",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBRip-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-03-10T01:53:28Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 13,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      },
+      {
+        "id": 8,
+        "name": "Season Pack Light"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 36,
+    "leechers": 38,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-15",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 220,
+    "ageHours": 5290.89134046175,
+    "ageMinutes": 317453.480427705,
+    "size": 9663054919,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "NoTag",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTI.1080p.WEB-DL.x265.AC-3.5.1-NoTag",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 361549,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-03-31T11:08:53Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 14,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      },
+      {
+        "id": 8,
+        "name": "Season Pack Light"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 20,
+    "leechers": 20,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-16",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2425.6877293515554,
+    "ageMinutes": 145541.26376109335,
+    "size": 16183335062,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.1080p.WEB.SDR.EAC3.5.1.H265-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 361549,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Contains these ignored terms: sdr",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T20:21:06Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 15,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      },
+      {
+        "id": 7,
+        "name": "Season Pack"
+      }
+    ],
+    "customFormatScore": 195,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 9,
+    "leechers": 9,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-17",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2425.2143960193057,
+    "ageMinutes": 145512.86376115834,
+    "size": 11302059420,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.1080p.WEB.SDR.EAC3.5.1.AV1-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 361549,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Contains these ignored terms: av1, sdr",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T20:49:30Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 16,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 175,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 7,
+    "leechers": 8,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-18",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 145,
+    "ageHours": 3480.379673798111,
+    "ageMinutes": 208822.78042788667,
+    "size": 23314482192,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "ARK01",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.1080p.WEB-DL.EAC3.5.1.x264-ARK01",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-06-14T21:39:35Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 17,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 175,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 5,
+    "leechers": 5,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-19",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 101,
+    "ageHours": 2424.6768960215,
+    "ageMinutes": 145480.61376129166,
+    "size": 23507720729,
+    "indexerId": 46,
+    "indexer": "Indexeur B (Prowlarr)",
+    "releaseGroup": "BYOR",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.1080p.WEB.EAC3.5.1.x264-BYOR",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 361549,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-1080p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2026-07-28T21:21:45Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 18,
+    "customFormats": [
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 175,
+    "magnetUrl": "REDACTED",
+    "infoHash": "",
+    "seeders": 1,
+    "leechers": 1,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-20",
+    "quality": {
+      "quality": {
+        "id": 3,
+        "name": "WEBDL-1080p",
+        "source": "web",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 2388,
+    "ageHours": 57314.478007133526,
+    "ageMinutes": 3438868.680428012,
+    "size": 17206699238,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "FTMVHD",
+    "releaseHash": "",
+    "title": "The Dark Crystal Age Of Resistance S01 Ep 01-10 TRUEFRENCH 1080p WEB-DL x264-FTMVHD.FRENCH",
+    "fullSeason": false,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [
+      1
+    ],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "16.0 GB is larger than maximum allowed 7.7 GB (for 61min)",
+      "WEBDL-1080p is not wanted in profile",
+      "Not enough seeders: 0. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2020-04-23T19:33:41Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 19,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      }
+    ],
+    "customFormatScore": 30,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-21",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webRip",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 2625,
+    "ageHours": 63004.98245157872,
+    "ageMinutes": 3780298.947094725,
+    "size": 21377276082,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.1080p.NF.WEBRip.DDP5.1.At",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "WEBRip-1080p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T17:03:25Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 20,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 34,
+    "leechers": 5,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-22",
+    "quality": {
+      "quality": {
+        "id": 5,
+        "name": "WEBDL-720p",
+        "source": "web",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2625,
+    "ageHours": 63012.674396024944,
+    "ageMinutes": 3780760.463761498,
+    "size": 12956782250,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "ARK01",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.720p.NF.WEB-DL.DD5.1.x264-ARK01.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-720p is not wanted in profile",
+      "Not enough seeders: 0. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T09:21:54Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 21,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-23",
+    "quality": {
+      "quality": {
+        "id": 14,
+        "name": "WEBRip-720p",
+        "source": "webRip",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2624,
+    "ageHours": 62985.082451581475,
+    "ageMinutes": 3779104.9470948884,
+    "size": 3155878779,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "FERVEX",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.VOSTFR.720p.10bit.WEBRip.2CH.x265.HEVC-FERVEX",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBRip-720p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-31T12:57:25Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 22,
+    "customFormats": [
+      {
+        "id": 8,
+        "name": "Season Pack Light"
+      },
+      {
+        "id": 5,
+        "name": "VOSTFR"
+      }
+    ],
+    "customFormatScore": 75,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-24",
+    "quality": {
+      "quality": {
+        "id": 5,
+        "name": "WEBDL-720p",
+        "source": "web",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2556,
+    "ageHours": 61346.94189602681,
+    "ageMinutes": 3680816.51376161,
+    "size": 8275904215,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "FTMVHD",
+    "releaseHash": "",
+    "title": "The Dark Crystal Age Of Resistance S01.TRUEFRENCH.720p.WEB-DL.x264-FTMVHD.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-720p is not wanted in profile",
+      "Not enough seeders: 0. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-11-07T19:05:51Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 23,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      }
+    ],
+    "customFormatScore": 30,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-25",
+    "quality": {
+      "quality": {
+        "id": 14,
+        "name": "WEBRip-720p",
+        "source": "webRip",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2625,
+    "ageHours": 63001.65995158383,
+    "ageMinutes": 3780099.59709503,
+    "size": 4611538419,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.COMPLETE.720p.NF.WEBRip.x",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "WEBRip-720p is not wanted in profile",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T20:22:46Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 24,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 35,
+    "leechers": 10,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-26",
+    "quality": {
+      "quality": {
+        "id": 5,
+        "name": "WEBDL-720p",
+        "source": "web",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2622,
+    "ageHours": 62928.76495158503,
+    "ageMinutes": 3775725.897095102,
+    "size": 4297084387,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseHash": "",
+    "title": "The Dark Crystal Age Of Resistance S01 Complete 720p WEB-DL x264",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "WEBDL-720p is not wanted in profile",
+      "Not enough seeders: 3. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-09-02T21:16:28Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 25,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 3,
+    "leechers": 3,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-27",
+    "quality": {
+      "quality": {
+        "id": 14,
+        "name": "WEBRip-720p",
+        "source": "webRip",
+        "resolution": 720
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 901,
+    "age": 2623,
+    "ageHours": 62968.43022936425,
+    "ageMinutes": 3778105.813761855,
+    "size": 5342370988,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseHash": "",
+    "title": "The Dark Crystal Age of Resistance S01 720p WEBRip Hindi English",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 27,
+        "name": "Hindi"
+      },
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "WEBRip-720p is not wanted in profile",
+      "Not enough seeders: 0. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-09-01T05:36:33Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 26,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-28",
+    "quality": {
+      "quality": {
+        "id": 9,
+        "name": "HDTV-1080p",
+        "source": "television",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 701,
+    "age": 2625,
+    "ageHours": 63004.96189603197,
+    "ageMinutes": 3780297.71376192,
+    "size": 11422271545,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseGroup": "R",
+    "releaseHash": "",
+    "title": "The Dark Crystal Age of Resistance S01 S01 1080p 5.1 x264-R",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "HDTV-1080p is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T17:04:39Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 27,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 1,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-29",
+    "quality": {
+      "quality": {
+        "id": 8,
+        "name": "WEBDL-480p",
+        "source": "web",
+        "resolution": 480
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 201,
+    "age": 2625,
+    "ageHours": 63012.319673811275,
+    "ageMinutes": 3780739.180428678,
+    "size": 5790114510,
+    "indexerId": 45,
+    "indexer": "Indexeur C (Prowlarr)",
+    "releaseGroup": "ARK01",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.of.Resistance.S01.MULTi.WEB-DL.x264-ARK01.FRENCH",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "WEBDL-480p is not wanted in profile",
+      "Not enough seeders: 0. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T09:43:11Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 28,
+    "customFormats": [
+      {
+        "id": 4,
+        "name": "FRENCH"
+      },
+      {
+        "id": 3,
+        "name": "MULTI"
+      }
+    ],
+    "customFormatScore": 205,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 0,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-30",
+    "quality": {
+      "quality": {
+        "id": 0,
+        "name": "Unknown",
+        "source": "unknown",
+        "resolution": 0
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1,
+    "age": 2625,
+    "ageHours": 63002.75439603442,
+    "ageMinutes": 3780165.263762065,
+    "size": 6351249689,
+    "indexerId": 12,
+    "indexer": "Indexeur F (Prowlarr)",
+    "releaseGroup": "AFG",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.Age.Of.Resistance.S01.COMPLETE.XviD-AFG[TGx]",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 1,
+        "name": "English"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal Age Of Resistance",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedSeasonNumber": 1,
+    "mappedEpisodeNumbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedSeriesId": 166,
+    "mappedEpisodeInfo": [
+      {
+        "id": 11580,
+        "seasonNumber": 1,
+        "episodeNumber": 1,
+        "title": "End. Begin. All the Same."
+      },
+      {
+        "id": 11581,
+        "seasonNumber": 1,
+        "episodeNumber": 2,
+        "title": "Nothing Is Simple Anymore"
+      },
+      {
+        "id": 11582,
+        "seasonNumber": 1,
+        "episodeNumber": 3,
+        "title": "What Was Sundered and Undone"
+      },
+      {
+        "id": 11583,
+        "seasonNumber": 1,
+        "episodeNumber": 4,
+        "title": "The First Thing I Remember Is Fire"
+      },
+      {
+        "id": 11584,
+        "seasonNumber": 1,
+        "episodeNumber": 5,
+        "title": "She Knows All the Secrets"
+      },
+      {
+        "id": 11585,
+        "seasonNumber": 1,
+        "episodeNumber": 6,
+        "title": "By Gelfling Hand ..."
+      },
+      {
+        "id": 11586,
+        "seasonNumber": 1,
+        "episodeNumber": 7,
+        "title": "Time to Make ... My Move"
+      },
+      {
+        "id": 11587,
+        "seasonNumber": 1,
+        "episodeNumber": 8,
+        "title": "Prophets Don't Know Everything"
+      },
+      {
+        "id": 11588,
+        "seasonNumber": 1,
+        "episodeNumber": 9,
+        "title": "The Crystal Calls"
+      },
+      {
+        "id": 11589,
+        "seasonNumber": 1,
+        "episodeNumber": 10,
+        "title": "A Single Piece Was Lost"
+      }
+    ],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "imdbId": "tt6905542",
+    "rejections": [
+      "Custom Formats  have score 0 below Series profile minimum 30",
+      "Unknown is not wanted in profile",
+      "Not enough seeders: 1. Minimum seeders: 4",
+      "Existing file on disk is of equal or higher preference: WEBRip-2160p v1"
+    ],
+    "publishDate": "2019-08-30T19:17:06Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": true,
+    "downloadAllowed": true,
+    "releaseWeight": 29,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 1,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 1,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  },
+  {
+    "guid": "guid-31",
+    "quality": {
+      "quality": {
+        "id": 15,
+        "name": "WEBRip-1080p",
+        "source": "webRip",
+        "resolution": 1080
+      },
+      "revision": {
+        "version": 1,
+        "real": 0,
+        "isRepack": false
+      }
+    },
+    "qualityWeight": 1101,
+    "age": 29,
+    "ageHours": 700.2624515913055,
+    "ageMinutes": 42015.74709548,
+    "size": 11051415334,
+    "indexerId": 47,
+    "indexer": "Indexeur D (Prowlarr)",
+    "releaseGroup": "TARDiS",
+    "releaseHash": "",
+    "title": "The.Dark.Crystal.2019.S01.MULTi.VFi.1080p.WEBRip.AC3.5.1.H265-TARDiS",
+    "fullSeason": true,
+    "sceneSource": false,
+    "seasonNumber": 1,
+    "languages": [
+      {
+        "id": 2,
+        "name": "French"
+      }
+    ],
+    "languageWeight": 0,
+    "seriesTitle": "The Dark Crystal 2019",
+    "episodeNumbers": [],
+    "absoluteEpisodeNumbers": [],
+    "mappedEpisodeNumbers": [],
+    "mappedAbsoluteEpisodeNumbers": [],
+    "mappedEpisodeInfo": [],
+    "approved": false,
+    "temporarilyRejected": false,
+    "rejected": true,
+    "tvdbId": 0,
+    "tvRageId": 0,
+    "rejections": [
+      "Unknown Series"
+    ],
+    "publishDate": "2026-10-08T17:46:37Z",
+    "commentUrl": "REDACTED",
+    "downloadUrl": "REDACTED",
+    "infoUrl": "REDACTED",
+    "episodeRequested": false,
+    "downloadAllowed": false,
+    "releaseWeight": 30,
+    "customFormats": [],
+    "customFormatScore": 0,
+    "magnetUrl": "REDACTED",
+    "infoHash": "REDACTED",
+    "seeders": 2,
+    "leechers": 0,
+    "protocol": "torrent",
+    "indexerFlags": 0,
+    "isDaily": false,
+    "isAbsoluteNumbering": false,
+    "isPossibleSpecialEpisode": false,
+    "special": false
+  }
+]

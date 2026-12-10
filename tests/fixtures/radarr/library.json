@@ -1,0 +1,717 @@
+{
+  "item": {
+    "title": "Colony",
+    "originalTitle": "군체",
+    "originalLanguage": {
+      "id": 21,
+      "name": "Korean"
+    },
+    "alternateTitles": [
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "Gunche",
+        "id": 28085
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "Grove",
+        "id": 28086
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "ยึดร่างคลั่ง",
+        "id": 28420
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "ZONA CERO",
+        "id": 28538
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "Zona Zero (Colony)",
+        "id": 28625
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "屍殺禁區",
+        "id": 28670
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "群体",
+        "id": 28675
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "مستعمرة",
+        "id": 28708
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "ໂຄໂລນີ",
+        "id": 29293
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "The Colony",
+        "id": 29294
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "Colony: Zona Cero",
+        "id": 30144
+      },
+      {
+        "sourceType": "tmdb",
+        "movieMetadataId": 3111,
+        "title": "コロニー／群体",
+        "id": 30815
+      }
+    ],
+    "secondaryYearSourceId": 0,
+    "sortTitle": "colony",
+    "sizeOnDisk": 20467109834,
+    "status": "released",
+    "overview": "Professor Se-jeong is thrust into a bloody nightmare when a rapidly mutating virus is released during a biotech conference causing authorities to seal the facility. Trapped inside with no escape, Se-jeong along with a small group of survivors must fight to stay alive while the infected undergo horrific transformations.",
+    "inCinemas": "2026-05-21T00:00:00Z",
+    "physicalRelease": "2026-09-28T00:00:00Z",
+    "digitalRelease": "2026-07-23T00:00:00Z",
+    "releaseDate": "2026-07-23T00:00:00Z",
+    "images": [
+      {
+        "coverType": "poster",
+        "url": "<path>",
+        "remoteUrl": "REDACTED"
+      },
+      {
+        "coverType": "fanart",
+        "url": "<path>",
+        "remoteUrl": "REDACTED"
+      }
+    ],
+    "website": "REDACTED",
+    "year": 2026,
+    "youTubeTrailerId": "LW6dpj1uCK8",
+    "studio": "Wow Point",
+    "path": "REDACTED",
+    "qualityProfileId": 7,
+    "hasFile": true,
+    "movieFileId": 3086,
+    "monitored": true,
+    "minimumAvailability": "released",
+    "isAvailable": true,
+    "folderName": "REDACTED",
+    "runtime": 123,
+    "cleanTitle": "colony",
+    "imdbId": "tt34385135",
+    "tmdbId": 1375646,
+    "titleSlug": "1375646",
+    "rootFolderPath": "REDACTED",
+    "certification": "R",
+    "genres": [
+      "Horror",
+      "Action",
+      "Science Fiction"
+    ],
+    "keywords": [
+      "aggressive",
+      "curious",
+      "disgusted",
+      "disturbed",
+      "horrified",
+      "vaccine",
+      "vindictive",
+      "zombie"
+    ],
+    "tags": [
+      5
+    ],
+    "added": "2026-03-13T09:23:59Z",
+    "ratings": {
+      "imdb": {
+        "votes": 22469,
+        "value": 6.5,
+        "type": "user"
+      },
+      "tmdb": {
+        "votes": 1522,
+        "value": 8.21,
+        "type": "user"
+      },
+      "metacritic": {
+        "votes": 0,
+        "value": 57,
+        "type": "user"
+      },
+      "rottenTomatoes": {
+        "votes": 0,
+        "value": 82,
+        "type": "user"
+      },
+      "trakt": {
+        "votes": 262,
+        "value": 7.68702,
+        "type": "user"
+      }
+    },
+    "movieFile": {
+      "movieId": 2714,
+      "relativePath": "REDACTED",
+      "path": "REDACTED",
+      "size": 20467109834,
+      "dateAdded": "2026-09-29T13:20:58Z",
+      "sceneName": "Colony.2026.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-XMEN",
+      "releaseGroup": "XMEN",
+      "edition": "",
+      "languages": [
+        {
+          "id": 2,
+          "name": "French"
+        },
+        {
+          "id": 21,
+          "name": "Korean"
+        }
+      ],
+      "quality": {
+        "quality": {
+          "id": 18,
+          "name": "WEBDL-2160p",
+          "source": "webdl",
+          "resolution": 2160,
+          "modifier": "none"
+        },
+        "revision": {
+          "version": 1,
+          "real": 0,
+          "isRepack": false
+        }
+      },
+      "indexerFlags": 0,
+      "mediaInfo": {
+        "audioBitrate": 768000,
+        "audioChannels": 5.1,
+        "audioCodec": "EAC3",
+        "audioLanguages": "fre/fre/kor/kor",
+        "audioStreamCount": 4,
+        "videoBitDepth": 8,
+        "videoBitrate": 19973713,
+        "videoCodec": "h265",
+        "videoFps": 24,
+        "videoDynamicRange": "",
+        "videoDynamicRangeType": "",
+        "resolution": "3840x1600",
+        "runTime": "2:02:21",
+        "scanType": "Progressive",
+        "subtitles": "fre/fre/fre/fre/fre/fre/fre"
+      },
+      "originalFilePath": "REDACTED",
+      "qualityCutoffNotMet": true,
+      "id": 3086
+    },
+    "popularity": 46.7006,
+    "lastSearchTime": "2026-11-06T22:01:56Z",
+    "statistics": {
+      "movieFileCount": 1,
+      "sizeOnDisk": 20467109834,
+      "releaseGroups": [
+        "XMEN"
+      ],
+      "movieFileQualities": [
+        {
+          "id": 18,
+          "name": "WEBDL-2160p",
+          "source": "webdl",
+          "resolution": 2160,
+          "modifier": "none"
+        }
+      ]
+    },
+    "id": 2714
+  },
+  "files": [
+    {
+      "movieId": 2714,
+      "relativePath": "REDACTED",
+      "path": "REDACTED",
+      "size": 20467109834,
+      "dateAdded": "2026-09-29T13:20:58Z",
+      "sceneName": "Colony.2026.MULTi.VFF.2160p.WEB-DL.DDP5.1.EAC3.H.265-XMEN",
+      "releaseGroup": "XMEN",
+      "edition": "",
+      "languages": [
+        {
+          "id": 2,
+          "name": "French"
+        },
+        {
+          "id": 21,
+          "name": "Korean"
+        }
+      ],
+      "quality": {
+        "quality": {
+          "id": 18,
+          "name": "WEBDL-2160p",
+          "source": "webdl",
+          "resolution": 2160,
+          "modifier": "none"
+        },
+        "revision": {
+          "version": 1,
+          "real": 0,
+          "isRepack": false
+        }
+      },
+      "customFormats": [
+        {
+          "id": 6,
+          "name": "FRENCH"
+        },
+        {
+          "id": 2,
+          "name": "MULTI"
+        }
+      ],
+      "customFormatScore": 150,
+      "indexerFlags": 0,
+      "mediaInfo": {
+        "audioBitrate": 768000,
+        "audioChannels": 5.1,
+        "audioCodec": "EAC3",
+        "audioLanguages": "fre/fre/kor/kor",
+        "audioStreamCount": 4,
+        "videoBitDepth": 8,
+        "videoBitrate": 19973713,
+        "videoCodec": "h265",
+        "videoFps": 24,
+        "videoDynamicRange": "",
+        "videoDynamicRangeType": "",
+        "resolution": "3840x1600",
+        "runTime": "2:02:21",
+        "scanType": "Progressive",
+        "subtitles": "fre/fre/fre/fre/fre/fre/fre"
+      },
+      "originalFilePath": "REDACTED",
+      "qualityCutoffNotMet": true,
+      "id": 3086
+    }
+  ],
+  "qualityProfile": {
+    "name": "1080to4K",
+    "upgradeAllowed": true,
+    "cutoff": 19,
+    "items": [
+      {
+        "quality": {
+          "id": 0,
+          "name": "Unknown",
+          "source": "unknown",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 24,
+          "name": "WORKPRINT",
+          "source": "workprint",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 25,
+          "name": "CAM",
+          "source": "cam",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 26,
+          "name": "TELESYNC",
+          "source": "telesync",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 27,
+          "name": "TELECINE",
+          "source": "telecine",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 29,
+          "name": "REGIONAL",
+          "source": "dvd",
+          "resolution": 480,
+          "modifier": "regional"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 28,
+          "name": "DVDSCR",
+          "source": "dvd",
+          "resolution": 480,
+          "modifier": "screener"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 1,
+          "name": "SDTV",
+          "source": "tv",
+          "resolution": 480,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 2,
+          "name": "DVD",
+          "source": "dvd",
+          "resolution": 0,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 23,
+          "name": "DVD-R",
+          "source": "dvd",
+          "resolution": 480,
+          "modifier": "remux"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "name": "WEB 480p",
+        "items": [
+          {
+            "quality": {
+              "id": 8,
+              "name": "WEBDL-480p",
+              "source": "webdl",
+              "resolution": 480,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": false
+          },
+          {
+            "quality": {
+              "id": 12,
+              "name": "WEBRip-480p",
+              "source": "webrip",
+              "resolution": 480,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": false
+          }
+        ],
+        "allowed": false,
+        "id": 1000
+      },
+      {
+        "quality": {
+          "id": 20,
+          "name": "Bluray-480p",
+          "source": "bluray",
+          "resolution": 480,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 21,
+          "name": "Bluray-576p",
+          "source": "bluray",
+          "resolution": 576,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 4,
+          "name": "HDTV-720p",
+          "source": "tv",
+          "resolution": 720,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "name": "WEB 720p",
+        "items": [
+          {
+            "quality": {
+              "id": 5,
+              "name": "WEBDL-720p",
+              "source": "webdl",
+              "resolution": 720,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": false
+          },
+          {
+            "quality": {
+              "id": 14,
+              "name": "WEBRip-720p",
+              "source": "webrip",
+              "resolution": 720,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": false
+          }
+        ],
+        "allowed": false,
+        "id": 1001
+      },
+      {
+        "quality": {
+          "id": 6,
+          "name": "Bluray-720p",
+          "source": "bluray",
+          "resolution": 720,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 9,
+          "name": "HDTV-1080p",
+          "source": "tv",
+          "resolution": 1080,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": true
+      },
+      {
+        "name": "WEB 1080p",
+        "items": [
+          {
+            "quality": {
+              "id": 3,
+              "name": "WEBDL-1080p",
+              "source": "webdl",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": true
+          },
+          {
+            "quality": {
+              "id": 15,
+              "name": "WEBRip-1080p",
+              "source": "webrip",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": true
+          }
+        ],
+        "allowed": true,
+        "id": 1002
+      },
+      {
+        "quality": {
+          "id": 7,
+          "name": "Bluray-1080p",
+          "source": "bluray",
+          "resolution": 1080,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": true
+      },
+      {
+        "quality": {
+          "id": 30,
+          "name": "Remux-1080p",
+          "source": "bluray",
+          "resolution": 1080,
+          "modifier": "remux"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 16,
+          "name": "HDTV-2160p",
+          "source": "tv",
+          "resolution": 2160,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "name": "WEB 2160p",
+        "items": [
+          {
+            "quality": {
+              "id": 18,
+              "name": "WEBDL-2160p",
+              "source": "webdl",
+              "resolution": 2160,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": true
+          },
+          {
+            "quality": {
+              "id": 17,
+              "name": "WEBRip-2160p",
+              "source": "webrip",
+              "resolution": 2160,
+              "modifier": "none"
+            },
+            "items": [],
+            "allowed": true
+          }
+        ],
+        "allowed": true,
+        "id": 1003
+      },
+      {
+        "quality": {
+          "id": 19,
+          "name": "Bluray-2160p",
+          "source": "bluray",
+          "resolution": 2160,
+          "modifier": "none"
+        },
+        "items": [],
+        "allowed": true
+      },
+      {
+        "quality": {
+          "id": 31,
+          "name": "Remux-2160p",
+          "source": "bluray",
+          "resolution": 2160,
+          "modifier": "remux"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 22,
+          "name": "BR-DISK",
+          "source": "bluray",
+          "resolution": 1080,
+          "modifier": "brdisk"
+        },
+        "items": [],
+        "allowed": false
+      },
+      {
+        "quality": {
+          "id": 10,
+          "name": "Raw-HD",
+          "source": "tv",
+          "resolution": 1080,
+          "modifier": "rawhd"
+        },
+        "items": [],
+        "allowed": false
+      }
+    ],
+    "minFormatScore": 150,
+    "cutoffFormatScore": 200,
+    "minUpgradeFormatScore": 50,
+    "formatItems": [
+      {
+        "format": 8,
+        "name": "4K Light",
+        "score": -25
+      },
+      {
+        "format": 7,
+        "name": "VFQ",
+        "score": -10000
+      },
+      {
+        "format": 6,
+        "name": "FRENCH",
+        "score": 50
+      },
+      {
+        "format": 4,
+        "name": "DV",
+        "score": 100
+      },
+      {
+        "format": 2,
+        "name": "MULTI",
+        "score": 100
+      },
+      {
+        "format": 1,
+        "name": "HDR",
+        "score": 50
+      }
+    ],
+    "language": {
+      "id": -1,
+      "name": "Any"
+    },
+    "id": 7
+  }
+}
