@@ -37,7 +37,7 @@ const movie = (id: number, title: string, year: number, size: number, quality: Q
 const offer = (size: number, quality: Quality, indexer: Offer['indexer'], seeders: number, extra: Partial<Offer> = {}): Offer => ({ size, quality, indexer, seeders, ...extra });
 
 export const MOVIES: Movie[] = [
-  movie(1, 'Tides of Iron', 2021, 78.4, 'Bluray-2160p', 200, [offer(24.6, 'Bluray-2160p', 1, 64), offer(19.8, 'WEB-2160p', 2, 41, { freeleech: true })]),
+  movie(1, 'Tides of Iron', 2021, 78.4, 'Bluray-2160p', 200, [offer(24.6, 'Bluray-2160p', 1, 64), offer(19.8, 'WEB-2160p', 2, 41, { freeleech: true }), offer(31.7, 'Bluray-2160p', 4, 230)]),
   movie(2, 'Shadows over Lisbon', 1991, 61.2, 'Bluray-2160p', 150, [offer(21.5, 'WEB-2160p', 3, 23)]),
   movie(3, 'The Last Lighthouse', 2018, 54.9, 'Bluray-2160p', 150, [offer(18.2, 'WEB-2160p', 1, 88), offer(26.7, 'Bluray-2160p', 3, 12)]),
   movie(4, 'The Sand Road', 2009, 38.6, 'Bluray-1080p', 100, [offer(11.4, 'Bluray-1080p', 2, 35)]),

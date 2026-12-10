@@ -12,7 +12,10 @@ import { testIntegration, upsertIntegration } from '../../src/server/integration
 import { Scanner } from '../../src/server/scanner/scanner.js';
 import { SearchGate } from '../../src/server/scanner/search-gate.js';
 import { updateSettings } from '../../src/server/settings.js';
+import { readCompletion } from '../../src/server/sonder/completion.js';
+import { SonderRunner } from '../../src/server/sonder/runner.js';
 import { GB, INDEXERS, MOVIES } from './catalog.js';
+import { DEMO_NETWORKS } from './networks.js';
 import { DEMO_API_KEY, DEMO_QBIT, type ServiceName } from './services.js';
 import { DOWNLOADING, HISTORY } from './story.js';
 
@@ -40,6 +43,8 @@ async function connect(db: Db, key: Buffer, urls: Record<ServiceName, string>, n
     { service: 'qbittorrent', baseUrl: urls.qbittorrent, username: DEMO_QBIT.username, secret: DEMO_QBIT.password },
     { service: 'prowlarr', baseUrl: urls.prowlarr, secret: DEMO_API_KEY },
     { service: 'tautulli', baseUrl: urls.tautulli, secret: DEMO_API_KEY },
+    { service: 'plex', baseUrl: urls.plex, secret: DEMO_API_KEY },
+    { service: 'tmdb', baseUrl: urls.tmdb, secret: DEMO_API_KEY },
   ] as const;
   for (const integration of integrations) {
     upsertIntegration(db, key, integration, { now });
@@ -154,6 +159,22 @@ function addPast(db: Db, now: Date): void {
   }
 }
 
+/**
+ * Follows the demo's networks and lets Completion price what Radarr and Sonarr hold with no file, one search at a time as
+ * the server would, an hour before now.
+ */
+async function complete(db: Db, key: Buffer, now: Date): Promise<void> {
+  updateSettings(db, { completionNetworks: DEMO_NETWORKS.map((n) => n.id) });
+  await readCompletion(db, key);
+  let clock = now.getTime() - 3_600_000;
+  const time = () => new Date(clock);
+  const runner = new SonderRunner({ db, connectors: activeConnectors(db, key), now: time, gate: new SearchGate({ db, now: time }) });
+  for (let search = 0; search < 20; search += 1) {
+    await runner.tick();
+    clock += 60_000;
+  }
+}
+
 /** A complete demo in `dir`: the database, its key and the sign-in the caller shows. The stand-ins must be listening. */
 export async function buildDemo(dir: string, urls: Record<ServiceName, string>, now: Date): Promise<{ username: string; password: string }> {
   prepareDemoDir(dir);
@@ -167,6 +188,7 @@ export async function buildDemo(dir: string, urls: Record<ServiceName, string>, 
     addTrackers(db, now);
     await scan(db, key, now);
     addPast(db, now);
+    await complete(db, key, now);
     return { username, password };
   } finally {
     db.close();

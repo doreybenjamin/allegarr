@@ -52,6 +52,11 @@ const go = async (path) => {
   await send('Page.navigate', { url: origin + path });
   await sleep(2000);
 };
+// Tabs answer to a real pointer press, not to `element.click()`.
+const press = async (selector) => {
+  const point = await run(`(() => { const r = (${selector}).getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; })()`);
+  for (const type of ['mousePressed', 'mouseReleased']) await send('Input.dispatchMouseEvent', { type, ...point, button: 'left', clickCount: 1 });
+};
 const shot = async (name) => {
   const { data } = await send('Page.captureScreenshot', { format: 'png' });
   writeFileSync(join(out, name), Buffer.from(data, 'base64'));
@@ -72,12 +77,25 @@ try {
     ['/en-cours', 'in-progress.png'],
     ['/remplacements', 'scan-results.png'],
     ['/bibliotheque', 'library.png'],
+    ['/completion', 'completion.png'],
     ['/termines', 'history.png'],
     ['/reglages', 'settings.png'],
   ]) {
     await go(path);
     await shot(name);
   }
+
+  // The other half of the Library page.
+  await go('/bibliotheque');
+  await press(`[...document.querySelectorAll('button, a')].find((b) => b.textContent.trim() === 'Poorly rated')`);
+  await sleep(1500);
+  await shot('library-rated.png');
+
+  // The releases Completion found for a missing title. They are shown, none is clicked.
+  await go('/completion');
+  await run(`const open = [...document.querySelectorAll('button')].find((b) => b.textContent.trim().startsWith('Releases')); open?.scrollIntoView(); window.scrollBy(0, -260); open?.click()`);
+  await sleep(1200);
+  await shot('completion-releases.png');
 
   // The qBittorrent form sits below the Radarr and Sonarr ones.
   await go('/reglages');
