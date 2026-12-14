@@ -52,6 +52,8 @@ jobs:
         uses: docker/metadata-action@c299e40c65443455700f0fdfc63efafe5b349051 # v5
         with:
           images: ghcr.io/doreybenjamin/allegarr
+          # Without this, a version tag adds latest by itself, whatever the rule below says.
+          flavor: latest=false
           tags: |
             type=ref,event=tag
             type=raw,value=latest,enable=${{ steps.latest.outputs.is_latest }}
