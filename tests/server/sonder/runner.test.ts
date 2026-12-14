@@ -97,10 +97,33 @@ describe('SonderRunner', () => {
     found = [release({ title: 'Light.WEB', sizeBytes: 9 * GiB, guid: 'other' })];
     await expect(runner.grab(id, { releaseTitle: 'Light.WEB', sizeBytes: 2 * GiB })).rejects.toThrow(/no longer available/);
     expect(grabbed).toEqual([]);
-    found = [release({ title: 'Light.WEB', sizeBytes: 2 * GiB, guid: 'light' })];
+    found = [release({ title: 'Light.WEB', sizeBytes: 2 * GiB, guid: 'stored' })];
     await runner.grab(id, { releaseTitle: 'Light.WEB', sizeBytes: 2 * GiB });
-    expect(grabbed).toEqual(['light']);
+    expect(grabbed).toEqual(['stored']);
     await expect(runner.grab(id, { releaseTitle: 'Light.WEB', sizeBytes: 2 * GiB })).rejects.toThrow(/already started/);
+  });
+
+  it('sends the release of the indexer that was chosen, not a twin with the same name and size', async () => {
+    const db = await seeded();
+    const twins = [release({ guid: 'on-a', indexerId: 1, indexer: 'A' }), release({ guid: 'on-b', indexerId: 2, indexer: 'B' })];
+    let found = twins;
+    const grabbed: string[] = [];
+    const time = clock(db);
+    const runner = new SonderRunner({
+      db,
+      connectors: () => [{ service: 'radarr' as const, search: async () => found, grab: async (r: { guid: string }) => void grabbed.push(r.guid) }],
+      now: time.at,
+      gate: time.gate,
+    });
+    await runner.tick();
+    const idOfB = (db.prepare("SELECT id FROM sonder_choices WHERE json_extract(release_json, '$.indexerId') = 2").get() as { id: number }).id;
+    const expected = { releaseTitle: 'Light.WEB', sizeBytes: 2 * GiB };
+    found = [twins[0]!];
+    await expect(runner.grab(idOfB, expected)).rejects.toThrow(/no longer available/);
+    expect(grabbed).toEqual([]);
+    found = twins;
+    await runner.grab(idOfB, expected);
+    expect(grabbed).toEqual(['on-b']);
   });
 
   it('puts a failed title back in the queue on request, only the units that failed', async () => {

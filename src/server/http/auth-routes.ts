@@ -2,6 +2,7 @@ import type { Context, Hono } from 'hono';
 import { deleteCookie, getCookie, setCookie } from 'hono/cookie';
 import { z } from 'zod';
 import { audit } from '../auth/audit.js';
+import { issueDeviceToken } from '../auth/device.js';
 import { AuthError, SecondFactorError } from '../auth/errors.js';
 import { authenticate } from '../auth/login.js';
 import { MAX_PASSWORD_LENGTH, PasswordPolicyError } from '../auth/password.js';
@@ -13,6 +14,8 @@ import { errorResponse, HttpError, readJson, validationError } from './errors.js
 import type { AppEnv, HttpContext } from './types.js';
 
 export const SESSION_COOKIE = '__Host-allegarr_session';
+const DEVICE_COOKIE = '__Host-allegarr_device';
+const DEVICE_COOKIE_MAX_AGE = 365 * 24 * 60 * 60;
 const OK: OkResponse = { ok: true };
 
 const password = z.string().max(MAX_PASSWORD_LENGTH);
@@ -25,7 +28,10 @@ const disableBody = z.object({ password, code: z.string().min(1).max(64) }).stri
 
 function startSession(c: Context, ctx: HttpContext, ip: string): void {
   const { token } = createSession(ctx.db, ctx.now(), { ip, userAgent: c.req.header('User-Agent')?.slice(0, 256) });
-  setCookie(c, SESSION_COOKIE, token, { httpOnly: true, secure: true, sameSite: 'Strict', path: '/', maxAge: ABSOLUTE_EXPIRY_MS / 1000 });
+  const cookie = { httpOnly: true, secure: true, sameSite: 'Strict', path: '/' } as const;
+  setCookie(c, SESSION_COOKIE, token, { ...cookie, maxAge: ABSOLUTE_EXPIRY_MS / 1000 });
+  const device = issueDeviceToken(ctx.db, ctx.key);
+  if (device) setCookie(c, DEVICE_COOKIE, device, { ...cookie, maxAge: DEVICE_COOKIE_MAX_AGE });
 }
 
 const clearSessionCookie = (c: Context) => deleteCookie(c, SESSION_COOKIE, { path: '/', secure: true });
@@ -63,7 +69,7 @@ export function registerAuthRoutes(app: Hono<AppEnv>, ctx: HttpContext): void {
   app.post('/api/auth/login', async (c) => {
     const body = await readJson(c, loginBody);
     const ip = ctx.clientIp(c);
-    const result = await authenticate(db, key, { ...body, ip, now: ctx.now() });
+    const result = await authenticate(db, key, { ...body, ip, now: ctx.now(), device: getCookie(c, DEVICE_COOKIE) });
     if (!result.ok) {
       return errorResponse(c, 401, 'INVALID_CREDENTIALS', 'Invalid credentials.', result.retryAfterSeconds ? { retryAfterSeconds: result.retryAfterSeconds } : {});
     }

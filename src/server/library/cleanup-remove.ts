@@ -52,13 +52,15 @@ export async function removeLibraryTitle(
   db: Db,
   key: Buffer,
   rawId: string,
-  options: { deleteFiles: boolean; addImportExclusion: boolean },
+  /** `title` is the name the list showed when the user confirmed. */
+  options: { title: string; deleteFiles: boolean; addImportExclusion: boolean },
   deps: { fetchImpl?: typeof fetch; now?: Date; connectors?: () => ArrConnector[] } = {},
 ): Promise<void> {
   const parsed = parseCleanupId(rawId);
   if (!parsed) throw new LibraryCleanupError('NOT_FOUND', 'Title not found.');
   const item = libraryCleanupItems(db).find((row) => row.id === parsed.id);
   if (!item) throw new LibraryCleanupError('NOT_READY', "This title is no longer in the library: the list was refreshed.");
+  if (item.title !== options.title) throw new LibraryCleanupError('NOT_READY', 'The library changed since this list was shown: nothing was removed.');
   if (blocked(db, parsed)) throw new LibraryCleanupError('REPLACEMENT_RUNNING', 'A replacement is running for this title.');
 
   const connectors = (deps.connectors ?? activeConnectors(db, key, { fetchImpl: deps.fetchImpl }))();
@@ -69,10 +71,22 @@ export async function removeLibraryTitle(
   const stillBlocked = () => {
     if (blocked(db, parsed)) throw new LibraryCleanupError('REPLACEMENT_RUNNING', 'A replacement is running for this title.');
   };
+  // Radarr and Sonarr ids can be reassigned (restore, rebuild, another instance): the id must still name the title that was listed.
+  const idField = parsed.kind === 'movie' ? 'tmdbId' : 'tvdbId';
+  const assertSameTitle = (current: { tmdbId: number | null; tvdbId: number | null }) => {
+    if (item.ids[idField] == null || current[idField] !== item.ids[idField]) {
+      const service = parsed.service === 'radarr' ? 'Radarr' : 'Sonarr';
+      throw new LibraryCleanupError('NOT_READY', `${service} no longer shows the same title here: nothing was removed. Scan the library again.`);
+    }
+  };
   beginLibraryRemove(parsed);
   try {
     stillBlocked();
-    const removed = await connector.removeFromLibrary(ref, options, stillBlocked);
+    const { deleteFiles, addImportExclusion } = options;
+    const removed = await connector.removeFromLibrary(ref, { deleteFiles, addImportExclusion }, (current) => {
+      stillBlocked();
+      assertSameTitle(current);
+    });
     if (!removed) {
       dropLocal(db, parsed);
       throw new LibraryCleanupError('NOT_READY', "This title is no longer in Radarr or Sonarr: the list was refreshed.");

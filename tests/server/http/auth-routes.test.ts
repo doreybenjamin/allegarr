@@ -136,6 +136,27 @@ describe('login and logout', () => {
   });
 });
 
+describe('known browser', () => {
+  it('gets its own cookie at sign-in, which lets it in while strangers hold the shared delay', async () => {
+    let address = '203.0.113.9';
+    const { app } = await makeApp({ getRemoteAddress: () => address });
+    const first = await call(app, 'POST', '/api/auth/login', { body: { username: 'admin', password: PASSWORD } });
+    const device = first.headers.getSetCookie().find((c) => c.startsWith('__Host-allegarr_device='))!;
+    expect(device).toMatch(/HttpOnly/);
+    expect(device).toMatch(/Secure/);
+    expect(device).toMatch(/SameSite=Strict/);
+
+    for (const stranger of ['198.51.100.1', '198.51.100.2']) {
+      address = stranger;
+      await call(app, 'POST', '/api/auth/login', { body: { username: 'admin', password: 'definitely wrong' } });
+    }
+    address = '203.0.113.9';
+    const body = { username: 'admin', password: PASSWORD };
+    expect((await call(app, 'POST', '/api/auth/login', { body })).status).toBe(401);
+    expect((await call(app, 'POST', '/api/auth/login', { body, cookie: device.split(';')[0]! })).status).toBe(200);
+  });
+});
+
 describe('sessions', () => {
   it('lists sessions, marks the current one, and revokes one or all', async () => {
     const { app } = await makeApp();

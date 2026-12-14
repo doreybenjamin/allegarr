@@ -1,6 +1,7 @@
 import type { Db } from '../db/index.js';
 import { audit } from './audit.js';
 import { safeEqual } from './crypto.js';
+import { deviceScope } from './device.js';
 import { verifyDummy, verifyPassword } from './password.js';
 import { ACCOUNT_SCOPE, clearAttempts, reserveAttempt, type Scope } from './rate-limit.js';
 import { getAccount } from './setup.js';
@@ -14,6 +15,8 @@ export interface LoginInput {
   code?: string;
   ip: string;
   now: Date;
+  /** The token of a browser that already signed in, see `device.ts`. */
+  device?: string;
 }
 
 /**
@@ -22,7 +25,7 @@ export interface LoginInput {
  */
 export async function authenticate(db: Db, key: Buffer, input: LoginInput): Promise<AuthResult> {
   const { ip, now } = input;
-  const scopes: Scope[] = [{ scope: 'ip', id: ip }, ACCOUNT_SCOPE];
+  const scopes: Scope[] = [{ scope: 'ip', id: ip }, deviceScope(db, key, input.device) ?? ACCOUNT_SCOPE];
 
   const gate = reserveAttempt(db, scopes, now);
   if (!gate.allowed) return { ok: false, retryAfterSeconds: gate.retryAfterSeconds };

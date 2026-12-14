@@ -84,7 +84,7 @@ function TitleRow({
     setBusy(true);
     setProblem(null);
     try {
-      await api(`/api/library-cleanup/${title.id}/remove`, { method: 'POST', body: { deleteFiles, addImportExclusion } });
+      await api(`/api/library-cleanup/${title.id}/remove`, { method: 'POST', body: { title: title.title, deleteFiles, addImportExclusion } });
       onRemoved(title.id, title.title);
     } catch (e) {
       setProblem(messageOf(e));

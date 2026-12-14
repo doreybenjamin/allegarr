@@ -216,6 +216,7 @@ export function createCore(cfg: ArrConfig, fetchImpl: typeof fetch | undefined, 
   }
 
   const idOrNull = (v: unknown): number | null => (typeof v === 'number' && Number.isInteger(v) && v > 0 ? v : null);
+  const titleIds = (raw: unknown) => (isRecord(raw) ? { tmdbId: idOrNull(raw.tmdbId), tvdbId: idOrNull(raw.tvdbId) } : { tmdbId: null, tvdbId: null });
 
   /** The title itself, then the queue, which also lists downloads that carry no id yet. */
   async function titleState(path: 'movie' | 'series', owner: 'movieId' | 'seriesId', id: number, hasNoFile: (raw: Json) => boolean): Promise<TitleState | null> {
@@ -223,7 +224,7 @@ export function createCore(cfg: ArrConfig, fetchImpl: typeof fetch | undefined, 
     if (raw === null) return null;
     if (!isRecord(raw)) throw unexpectedResponse();
     const downloaded = !hasNoFile(raw) || (await queueRecords()).some((r) => r[owner] === id);
-    return { tmdbId: idOrNull(raw.tmdbId), tvdbId: idOrNull(raw.tvdbId), downloaded };
+    return { ...titleIds(raw), downloaded };
   }
 
   const shared: Omit<ArrConnector, 'listUnits' | 'getUnit' | 'listEpisodeIds' | 'stopMonitoring' | 'importDownloadIds' | 'removeFromLibrary' | 'titleState'> = {
@@ -324,5 +325,5 @@ export function createCore(cfg: ArrConfig, fetchImpl: typeof fetch | undefined, 
   /** Queues one command of the service. */
   const command = async (body: Json) => parseShape(commandSchema, await post('command', body));
 
-  return { get, put, del, command, orGone, profiles, profile, shared, titleState };
+  return { get, put, del, command, orGone, profiles, profile, shared, titleState, titleIds };
 }

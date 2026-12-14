@@ -111,7 +111,9 @@ export class SonderRunner {
       throw e instanceof ArrError ? e : new SonderError('ADD_FAILED', 'Search failed.');
     }
     const settings = getSettings(this.deps.db);
-    const fresh = selectProspect(releases, {
+    // Two indexers can list the same name with the same size: only the one that was shown will do.
+    const same = releases.filter((r) => r.guid === stored.guid && r.indexerId === stored.indexerId);
+    const fresh = selectProspect(same, {
       unitKind: row.kind === 'movie' ? 'movie' : 'season',
       packsOnly: settings.seasonPacksOnly,
       excludedTerms: settings.excludedTerms,

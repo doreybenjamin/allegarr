@@ -5,7 +5,7 @@ import { updateSettings } from '../../../src/server/settings.js';
 import { saveTokens } from '../../../src/server/trakt/store.js';
 import { call, KEY, loginCookie, makeApp } from './helpers.js';
 
-const movie = { title: 'Colony', hasFile: true, id: 1 };
+const movie = { title: 'Colony', hasFile: true, id: 1, tmdbId: 10 };
 const tautulli = (body: { response: { result: string; data: unknown } }) =>
   new Response(JSON.stringify(body), { headers: { 'content-type': 'application/json' } });
 
@@ -228,7 +228,7 @@ describe('POST /api/library-cleanup/:id/remove', () => {
   it('deletes one film after a re-read, files off, and journals it', async () => {
     const { fetchImpl, deleted } = arrAndTautulli();
     const { app, db, cookie } = await signedIn(fetchImpl);
-    const res = await call(app, 'POST', '/api/library-cleanup/radarr:movie:1/remove', { cookie, body: { deleteFiles: false, addImportExclusion: false } });
+    const res = await call(app, 'POST', '/api/library-cleanup/radarr:movie:1/remove', { cookie, body: { title: 'Colony (2026)', deleteFiles: false, addImportExclusion: false } });
     expect(res.status).toBe(200);
     expect(deleted).toEqual(['?deleteFiles=false&addImportExclusion=false']);
     expect(db.prepare('SELECT COUNT(*) AS n FROM titles').get()).toEqual({ n: 0 });
@@ -239,11 +239,11 @@ describe('POST /api/library-cleanup/:id/remove', () => {
   it('refuses a list, all, and a missing title', async () => {
     const { fetchImpl } = arrAndTautulli();
     const { app, cookie } = await signedIn(fetchImpl);
-    expect((await call(app, 'POST', '/api/library-cleanup/all/remove', { cookie, body: { deleteFiles: false, addImportExclusion: false } })).status).toBe(404);
-    expect((await call(app, 'POST', '/api/library-cleanup/radarr:movie:1,2/remove', { cookie, body: { deleteFiles: false, addImportExclusion: false } })).status).toBe(404);
-    const listed = await call(app, 'POST', '/api/library-cleanup/radarr:movie:1/remove', { cookie, body: { ids: [1, 2], deleteFiles: false, addImportExclusion: false } });
+    expect((await call(app, 'POST', '/api/library-cleanup/all/remove', { cookie, body: { title: 'Colony (2026)', deleteFiles: false, addImportExclusion: false } })).status).toBe(404);
+    expect((await call(app, 'POST', '/api/library-cleanup/radarr:movie:1,2/remove', { cookie, body: { title: 'Colony (2026)', deleteFiles: false, addImportExclusion: false } })).status).toBe(404);
+    const listed = await call(app, 'POST', '/api/library-cleanup/radarr:movie:1/remove', { cookie, body: { ids: [1, 2], title: 'Colony (2026)', deleteFiles: false, addImportExclusion: false } });
     expect(listed.status).toBe(400);
-    const gone = await call(app, 'POST', '/api/library-cleanup/radarr:movie:9/remove', { cookie, body: { deleteFiles: false, addImportExclusion: false } });
+    const gone = await call(app, 'POST', '/api/library-cleanup/radarr:movie:9/remove', { cookie, body: { title: 'Colony (2026)', deleteFiles: false, addImportExclusion: false } });
     expect(gone.status).toBe(409);
   });
 });

@@ -212,7 +212,7 @@ export function createSonarrConnector(cfg: ArrConfig, fetchImpl?: typeof fetch):
       if (ref.kind !== 'series') throw incompatible();
       const existing = await core.orGone(core.get(`series/${ref.seriesId}`));
       if (existing === null) return false;
-      beforeDelete?.();
+      beforeDelete?.(core.titleIds(existing));
       await core.del(`series/${ref.seriesId}`, { deleteFiles: options.deleteFiles, addImportListExclusion: options.addImportExclusion });
       return true;
     },

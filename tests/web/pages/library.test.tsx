@@ -62,7 +62,7 @@ describe('Library', () => {
     expect(isChecked(within(confirm).getByRole('checkbox', { name: /Block re-import/ }))).toBe(false);
     await userEvent.click(within(confirm).getByRole('button', { name: 'Remove from Radarr' }));
     expect(await screen.findByText('Removed from the library: <b>Colony</b> (2026)')).toBeTruthy();
-    expect(bodyOf(fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'POST')!)).toEqual({ deleteFiles: false, addImportExclusion: false });
+    expect(bodyOf(fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'POST')!)).toEqual({ title: '<b>Colony</b> (2026)', deleteFiles: false, addImportExclusion: false });
     expect(screen.queryByRole('button', { name: /Remove…/ })).toBeNull();
   });
 
@@ -74,7 +74,7 @@ describe('Library', () => {
     expect(screen.getByText(/cannot be undone/)).toBeTruthy();
     await userEvent.click(screen.getByRole('button', { name: 'Remove from Radarr' }));
     await waitFor(() => expect(fn.mock.calls.some((c) => (c[1] as RequestInit | undefined)?.method === 'POST')).toBe(true));
-    expect(bodyOf(fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'POST')!)).toEqual({ deleteFiles: true, addImportExclusion: true });
+    expect(bodyOf(fn.mock.calls.find((c) => (c[1] as RequestInit | undefined)?.method === 'POST')!)).toEqual({ title: '<b>Colony</b> (2026)', deleteFiles: true, addImportExclusion: true });
   });
 
   it('keeps the row and says why when the removal is refused', async () => {

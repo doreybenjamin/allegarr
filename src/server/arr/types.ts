@@ -186,8 +186,8 @@ export interface ArrConnector {
   removeFromLibrary(
     ref: { kind: 'movie'; movieId: number } | { kind: 'series'; seriesId: number },
     options: { deleteFiles: boolean; addImportExclusion: boolean },
-    /** Called after the Arr re-read, before DELETE. Throw to abort. */
-    beforeDelete?: () => void,
+    /** Called before DELETE with the ids of the title just re-read: an id of the service can come to name another title. Throw to abort. */
+    beforeDelete?: (current: { tmdbId: number | null; tvdbId: number | null }) => void,
   ): Promise<boolean>;
 }
 

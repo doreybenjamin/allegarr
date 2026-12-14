@@ -177,7 +177,7 @@ export function createRadarrConnector(cfg: ArrConfig, fetchImpl?: typeof fetch):
       if (ref.kind !== 'movie') throw new ArrError('http', 'Unit incompatible with Radarr');
       const existing = await core.orGone(core.get(`movie/${ref.movieId}`));
       if (existing === null) return false;
-      beforeDelete?.();
+      beforeDelete?.(core.titleIds(existing));
       await core.del(`movie/${ref.movieId}`, { deleteFiles: options.deleteFiles, addImportExclusion: options.addImportExclusion });
       return true;
     },

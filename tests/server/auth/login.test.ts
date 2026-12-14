@@ -2,6 +2,8 @@ import { generateSync } from 'otplib';
 import { describe, expect, it } from 'vitest';
 import { decryptSecret } from '../../../src/server/auth/crypto.js';
 import { authenticate } from '../../../src/server/auth/login.js';
+import { issueDeviceToken } from '../../../src/server/auth/device.js';
+import { changePassword, confirmPassword } from '../../../src/server/auth/setup.js';
 import { beginTotpEnrollment, confirmTotpEnrollment, disableTotp } from '../../../src/server/auth/totp.js';
 import { openDb, type Db } from '../../../src/server/db/index.js';
 import { KEY, PASSWORD, T0, at, dbWithAccount, login } from './helpers.js';
@@ -157,6 +159,54 @@ describe('rate limiting', () => {
   });
 });
 
+describe('known device', () => {
+  // Strangers, one address each, until the shared delay is running at T0 + the returned number of seconds.
+  async function strangers(db: Db): Promise<number> {
+    let t = 0;
+    for (let i = 0; i < 6; i++) {
+      const r = await authenticate(db, KEY, bad({ ip: `198.51.100.${i + 1}`, now: at(T0, t) }));
+      if (i < 5) t += (r as { retryAfterSeconds?: number }).retryAfterSeconds ?? 1;
+    }
+    return t;
+  }
+
+  it('is not held back by the delay strangers build up', async () => {
+    const db = await dbWithAccount();
+    const device = issueDeviceToken(db, KEY)!;
+    const t = await strangers(db);
+    expect(await authenticate(db, KEY, login(undefined, { now: at(T0, t + 1) }))).toEqual({ ok: false, retryAfterSeconds: 14 });
+    expect(await authenticate(db, KEY, login(undefined, { now: at(T0, t + 1), device }))).toEqual({ ok: true });
+    // The strangers' count stays: the owner signing in does not give them their speed back.
+    expect(attempts(db, 'account')!.failures).toBe(6);
+  });
+
+  it('has its own lock after 5 failures, whatever the address', async () => {
+    const db = await dbWithAccount();
+    const device = issueDeviceToken(db, KEY)!;
+    for (let i = 0; i < 5; i++) await authenticate(db, KEY, bad({ device, ip: `198.51.100.${i + 1}`, now: at(T0, i * 20) }));
+    expect(await authenticate(db, KEY, login(undefined, { device, now: at(T0, 140) }))).toMatchObject({ ok: false, retryAfterSeconds: expect.any(Number) });
+  });
+
+  it.each([
+    ['made up', async () => 'abc.def'],
+    ['signed with another key', async (db: Db) => issueDeviceToken(db, Buffer.alloc(32, 1))!],
+    [
+      'issued before the password changed',
+      async (db: Db) => {
+        const device = issueDeviceToken(db, KEY)!;
+        await changePassword(db, { current: PASSWORD, next: 'another long password', now: T0 });
+        await changePassword(db, { current: 'another long password', next: PASSWORD, now: T0 });
+        return device;
+      },
+    ],
+  ])('is not recognised when %s', async (_name, token) => {
+    const db = await dbWithAccount();
+    const device = await token(db);
+    const t = await strangers(db);
+    expect(await authenticate(db, KEY, login(undefined, { now: at(T0, t + 1), device }))).toEqual({ ok: false, retryAfterSeconds: 14 });
+  });
+});
+
 describe('TOTP', () => {
   it('encrypts the secret at rest and returns an otpauth URI and 10 recovery codes', async () => {
     const db = await dbWithAccount();
@@ -244,6 +294,19 @@ describe('TOTP', () => {
     }
     // Locked: even a right code is refused for now.
     await expect(disableTotp(db, KEY, { password: PASSWORD, code: '000000', now: at(T0, 160) })).rejects.toMatchObject({ retryAfterSeconds: expect.any(Number) });
+  });
+
+  it('keeps counting wrong codes when a password-only confirmation succeeds in between', async () => {
+    const db = await dbWithAccount();
+    const e = await enroll(db);
+    for (let i = 0; i < 5; i++) {
+      await expect(disableTotp(db, KEY, { password: PASSWORD, code: '000000', now: at(T0, 60 + i * 20) })).rejects.toThrow('Invalid code');
+      await confirmPassword(db, PASSWORD, at(T0, 70 + i * 20));
+    }
+    const now = at(T0, 180);
+    const code = generateSync({ secret: e.secret, epoch: epoch(now) });
+    await expect(disableTotp(db, KEY, { password: PASSWORD, code, now })).rejects.toThrow('Too many attempts');
+    expect(db.prepare('SELECT totp_enabled FROM account').get()).toEqual({ totp_enabled: 1 });
   });
 
   it('refuses to begin enrollment when already enabled', async () => {

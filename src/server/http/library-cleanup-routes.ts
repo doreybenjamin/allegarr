@@ -19,7 +19,7 @@ const listQuery = z.object({
   tab: z.enum(['watched', 'rated']).optional(),
   watchers: watchersParam.optional(),
 });
-const removeBody = z.object({ deleteFiles: z.boolean(), addImportExclusion: z.boolean() }).strict();
+const removeBody = z.object({ title: z.string().min(1).max(1000), deleteFiles: z.boolean(), addImportExclusion: z.boolean() }).strict();
 const noBody = z.object({}).strict();
 
 export function registerLibraryCleanupRoutes(app: Hono<AppEnv>, ctx: HttpContext): void {

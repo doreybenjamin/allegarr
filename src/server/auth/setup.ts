@@ -2,7 +2,7 @@ import type { Db } from '../db/index.js';
 import { audit } from './audit.js';
 import { AuthError, SecondFactorError } from './errors.js';
 import { assertPasswordPolicy, hashPassword, verifyDummy, verifyPassword } from './password.js';
-import { CONFIRM_SCOPE, clearAttempts, reserveAttempt } from './rate-limit.js';
+import { CONFIRM_CODE_SCOPE, CONFIRM_SCOPE, clearAttempts, reserveAttempt } from './rate-limit.js';
 import { revokeAllSessions } from './sessions.js';
 
 interface AccountRow {
@@ -51,16 +51,17 @@ export async function createAccount(
  */
 /**
  * With `alsoRequire`, a second check (the code of the second factor) must pass too before the count is cleared: both share one
- * attempt, so a right password never resets the count of wrong codes.
+ * attempt, also counted apart, so a right password never resets the count of wrong codes.
  */
 export async function confirmPassword(db: Db, password: string, now: Date, alsoRequire?: () => boolean): Promise<void> {
-  const gate = reserveAttempt(db, [CONFIRM_SCOPE], now);
+  const scopes = alsoRequire ? [CONFIRM_SCOPE, CONFIRM_CODE_SCOPE] : [CONFIRM_SCOPE];
+  const gate = reserveAttempt(db, scopes, now);
   if (!gate.allowed) throw new AuthError('Too many attempts', gate.retryAfterSeconds);
   const row = getAccount(db);
   const ok = row?.password_hash ? await verifyPassword(row.password_hash, password) : await verifyDummy(password);
   if (!ok) throw new AuthError('Invalid credentials', gate.delaySeconds > 0 ? gate.delaySeconds : undefined);
   if (alsoRequire && !alsoRequire()) throw new SecondFactorError(gate.delaySeconds > 0 ? gate.delaySeconds : undefined);
-  clearAttempts(db, [CONFIRM_SCOPE]);
+  clearAttempts(db, scopes);
 }
 
 export async function changePassword(db: Db, input: { current: string; next: string; now: Date }): Promise<void> {

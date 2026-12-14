@@ -7,11 +7,13 @@ export interface Scope {
   throttleOnly?: boolean;
 }
 
-// Every login counts here, from any address. It slows down guesses spread over many addresses (one every 15 s at most once
+// Every login from a browser not seen before counts here, from any address. It slows down guesses spread over many addresses (one every 15 s at most once
 // they pile up) but never locks: otherwise a few requests from anyone would keep the owner out for good.
 export const ACCOUNT_SCOPE: Scope = { scope: 'account', id: 'account', throttleOnly: true };
 // Password confirmations inside a session have their own count: failed logins from anyone else never block the owner there.
 export const CONFIRM_SCOPE: Scope = { scope: 'account', id: 'confirm' };
+// Wrong second-factor codes: only a right password with a right code clears them, never a confirmation of the password alone.
+export const CONFIRM_CODE_SCOPE: Scope = { scope: 'account', id: 'confirm-code' };
 
 // Delay after the 1st..4th consecutive failure; the 5th and later lock, or keep the last delay for a throttle-only scope.
 const DELAYS_SECONDS = [0, 2, 5, 15];
