@@ -103,7 +103,7 @@ No clone? Create a folder, save this as `compose.yaml` in it, then run `docker c
 ```yaml
 services:
   allegarr:
-    image: ghcr.io/doreybenjamin/allegarr:v0.1.0  # pin a version rather than latest
+    image: ghcr.io/doreybenjamin/allegarr:v0.1.1  # pin a version rather than latest
     container_name: allegarr
     restart: unless-stopped
     user: "1000:1000"
